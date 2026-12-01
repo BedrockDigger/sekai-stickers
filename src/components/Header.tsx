@@ -30,15 +30,18 @@ export function Header({
       : themePreference === "light"
         ? "Theme: Light — switch to Dark"
         : "Theme: Dark — switch to Auto";
+
   return (
-    <header className="w-full max-w-6xl mx-auto px-3 sm:px-6 pt-3 sm:pt-5">
-      <div className="glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-3 flex items-center justify-between gap-3">
+    <header className="studio-header animate-glass-enter w-full max-w-6xl mx-auto studio-safe-x pt-3 sm:pt-5">
+      <div className="studio-header-bar glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div
-            className="w-10 h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
+            key={sticker.id}
+            className="animate-sticker-pop w-10 h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
             style={{
-              backgroundColor: "rgba(var(--accent-rgb), 0.16)",
-              borderColor: "rgba(var(--accent-rgb), 0.4)",
+              backgroundColor: "rgba(var(--accent-rgb), 0.18)",
+              borderColor: "rgba(var(--accent-rgb), 0.45)",
+              boxShadow: "0 4px 14px -4px rgba(var(--accent-rgb), 0.45)",
             }}
           >
             <img
@@ -51,7 +54,12 @@ export function Header({
             <h1 className="font-display text-sm sm:text-xl leading-tight truncate tracking-wide">
               <span className="sm:hidden">Sekai </span>
               <span className="hidden sm:inline">Project Sekai </span>
-              <span style={{ color: "var(--accent-text)" }}>Stickers</span>
+              <span
+                className="transition-colors duration-300"
+                style={{ color: "var(--accent-text)" }}
+              >
+                Stickers
+              </span>
             </h1>
             <p className="hidden sm:block text-[11px] text-[var(--text-secondary)] leading-none mt-0.5">
               Custom Stamp Studio · {STICKERS.length} Stickers
@@ -63,16 +71,19 @@ export function Header({
           <button
             type="button"
             onClick={onToggleTheme}
-            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
+            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
             aria-label={themeTitle}
             title={themeTitle}
           >
             {themePreference === "auto" ? (
-              <Monitor className="w-4 h-4" style={{ color: "var(--accent-text)" }} />
+              <Monitor
+                className="w-4 h-4 transition-transform duration-200 group-hover:scale-110"
+                style={{ color: "var(--accent-text)" }}
+              />
             ) : themePreference === "light" ? (
-              <Sun className="w-4 h-4 text-amber-500" />
+              <Sun className="w-4 h-4 text-amber-500 transition-transform duration-300 group-hover:rotate-45" />
             ) : (
-              <Moon className="w-4 h-4 text-indigo-300" />
+              <Moon className="w-4 h-4 text-indigo-300 transition-transform duration-300 group-hover:-rotate-12" />
             )}
             <span className="hidden md:inline">{themeLabel}</span>
           </button>
@@ -80,11 +91,11 @@ export function Header({
           <button
             type="button"
             onClick={onOpenCredits}
-            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
+            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
             aria-label="Credits and info"
             title="Credits & Info"
           >
-            <Info className="w-4 h-4" />
+            <Info className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
             <span className="hidden md:inline">Credits</span>
           </button>
 
@@ -92,11 +103,11 @@ export function Header({
             href="https://github.com/BedrockDigger/sekai-stickers"
             target="_blank"
             rel="noopener noreferrer"
-            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10"
+            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium"
             aria-label="View source on GitHub"
             title="Star on GitHub"
           >
-            <Github className="w-4 h-4" />
+            <Github className="w-4 h-4 transition-transform duration-200 group-hover:scale-110" />
             <span className="hidden md:inline">GitHub</span>
           </a>
         </nav>

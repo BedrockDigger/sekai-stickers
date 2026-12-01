@@ -94,7 +94,7 @@ function HorizontalScrollRow({ children, label, resetKey }: HorizontalScrollRowP
           <button
             type="button"
             onClick={() => scrollByDirection(-1)}
-            className="pointer-events-auto w-7 h-7 rounded-full border border-[var(--glass-border)] bg-[var(--glass-bg-strong)] hover:bg-[var(--surface-muted)] shadow-sm flex items-center justify-center text-[var(--text-primary)] cursor-pointer transition-colors"
+            className="pointer-events-auto glass-control w-7 h-7 rounded-full flex items-center justify-center text-[var(--text-primary)] cursor-pointer"
             aria-label={`Scroll ${label} left`}
           >
             <ChevronLeft className="w-4 h-4" />
@@ -107,7 +107,7 @@ function HorizontalScrollRow({ children, label, resetKey }: HorizontalScrollRowP
           <button
             type="button"
             onClick={() => scrollByDirection(1)}
-            className="pointer-events-auto w-7 h-7 rounded-full border border-[var(--glass-border)] bg-[var(--glass-bg-strong)] hover:bg-[var(--surface-muted)] shadow-sm flex items-center justify-center text-[var(--text-primary)] cursor-pointer transition-colors"
+            className="pointer-events-auto glass-control w-7 h-7 rounded-full flex items-center justify-center text-[var(--text-primary)] cursor-pointer"
             aria-label={`Scroll ${label} right`}
           >
             <ChevronRight className="w-4 h-4" />
@@ -208,18 +208,23 @@ export function StickerBrowser({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-4 bg-black/65 backdrop-blur-sm"
+      className="animate-backdrop-fade fixed inset-0 z-50 flex items-end sm:items-center justify-center sm:p-4 bg-black/65 backdrop-blur-md"
       role="dialog"
       aria-modal="true"
       aria-labelledby="sticker-browser-title"
       onClick={onClose}
     >
       <div
-        className="glass-modal w-full sm:max-w-4xl h-[90dvh] sm:h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden"
+        className="studio-browser-sheet animate-sheet-up sm:animate-modal-pop glass-modal w-full sm:max-w-4xl h-[90dvh] sm:h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
+        {/* Mobile bottom-sheet drag indicator */}
+        <div className="sm:hidden flex justify-center pt-2.5 pb-0.5 shrink-0">
+          <span className="w-10 h-1 rounded-full bg-current opacity-20" />
+        </div>
+
         {/* Top Bar */}
-        <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-[var(--glass-border)] shrink-0">
+        <div className="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-3.5 border-b border-[var(--glass-border-subtle)] shrink-0">
           <div>
             <h2 id="sticker-browser-title" className="text-base sm:text-lg font-semibold">
               Browse Stickers
@@ -231,7 +236,7 @@ export function StickerBrowser({
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[40px] min-w-[40px] rounded-xl flex items-center justify-center hover:bg-black/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
+            className="glass-control min-h-[40px] min-w-[40px] rounded-xl flex items-center justify-center cursor-pointer"
             aria-label="Close sticker browser"
           >
             <X className="w-5 h-5" />
@@ -239,7 +244,7 @@ export function StickerBrowser({
         </div>
 
         {/* Search + Filter Controls */}
-        <div className="px-4 sm:px-6 pt-3 pb-2.5 space-y-2 border-b border-[var(--glass-border)] shrink-0 min-w-0">
+        <div className="px-4 sm:px-6 pt-3 pb-2.5 space-y-2 border-b border-[var(--glass-border-subtle)] shrink-0 min-w-0">
           {/* Single-line Search Input */}
           <div className="relative">
             <Search className="w-4 h-4 text-[var(--text-secondary)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -250,7 +255,7 @@ export function StickerBrowser({
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by character, sticker name, caption, or ID..."
-              className="w-full min-h-[42px] pl-10 pr-10 rounded-xl bg-[var(--surface-muted)] border border-[var(--glass-border)] text-sm focus:outline-none focus:ring-2"
+              className="w-full min-h-[42px] pl-10 pr-10 rounded-xl bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] text-sm focus:outline-none focus:ring-2 transition-shadow"
               style={{
                 // @ts-expect-error Tailwind focus ring custom property
                 "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
@@ -269,23 +274,15 @@ export function StickerBrowser({
           </div>
 
           {/* Unit Tabs */}
-          <HorizontalScrollRow label="unit filters">
+          <HorizontalScrollRow label="Unit filters">
             <button
               type="button"
               onClick={() => handleUnitChange("all")}
-              className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border ${
+              className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-all cursor-pointer ${
                 unitFilter === "all"
-                  ? "border-transparent shadow-xs"
-                  : "border-[var(--glass-border)] bg-[var(--surface-muted)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                  ? "glass-accent-btn"
+                  : "glass-control text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
-              style={
-                unitFilter === "all"
-                  ? {
-                      backgroundColor: "var(--accent-solid)",
-                      color: "var(--accent-on-solid)",
-                    }
-                  : undefined
-              }
             >
               All Units
             </button>
@@ -296,19 +293,11 @@ export function StickerBrowser({
                   key={unit.id}
                   type="button"
                   onClick={() => handleUnitChange(unit.id)}
-                  className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
+                  className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 ${
                     active
-                      ? "border-transparent shadow-xs"
-                      : "border-[var(--glass-border)] bg-[var(--surface-muted)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                      ? "glass-accent-btn"
+                      : "glass-control text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
                   }`}
-                  style={
-                    active
-                      ? {
-                          backgroundColor: "var(--accent-solid)",
-                          color: "var(--accent-on-solid)",
-                        }
-                      : undefined
-                  }
                 >
                   <span
                     className="w-2 h-2 rounded-full shrink-0"
@@ -321,7 +310,7 @@ export function StickerBrowser({
           </HorizontalScrollRow>
 
           {/* Character Chips */}
-          <HorizontalScrollRow label="character filters" resetKey={unitFilter}>
+          <HorizontalScrollRow label="Character filters" resetKey={unitFilter}>
             {unitCharacters.map((char) => {
               const active = characterFilter === char.key;
               return (
@@ -331,17 +320,14 @@ export function StickerBrowser({
                   onClick={() =>
                     setCharacterFilter(active ? null : char.key)
                   }
-                  className={`shrink-0 min-h-[32px] px-2.5 rounded-xl text-xs font-medium whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
-                    active
-                      ? "border-transparent"
-                      : "border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10"
-                  }`}
+                  className="glass-control shrink-0 min-h-[32px] px-2.5 rounded-xl text-xs font-medium whitespace-nowrap cursor-pointer flex items-center gap-1.5"
                   style={
                     active
                       ? {
-                          backgroundColor: "rgba(var(--accent-rgb), 0.2)",
-                          borderColor: "rgba(var(--accent-rgb), 0.65)",
+                          backgroundColor: "rgba(var(--accent-rgb), 0.22)",
+                          borderColor: "rgba(var(--accent-rgb), 0.7)",
                           color: "var(--accent-text)",
+                          boxShadow: "0 4px 14px -4px rgba(var(--accent-rgb), 0.45)",
                         }
                       : undefined
                   }
@@ -368,11 +354,7 @@ export function StickerBrowser({
               <button
                 type="button"
                 onClick={clearFilters}
-                className="min-h-[40px] px-4 rounded-xl text-xs font-semibold cursor-pointer"
-                style={{
-                  backgroundColor: "var(--accent-solid)",
-                  color: "var(--accent-on-solid)",
-                }}
+                className="glass-accent-btn min-h-[40px] px-4 rounded-xl text-xs font-semibold cursor-pointer"
               >
                 Reset filters
               </button>
@@ -389,16 +371,15 @@ export function StickerBrowser({
                       onSelect(index);
                       onClose();
                     }}
-                    className={`group relative rounded-2xl p-2 border text-left transition-all cursor-pointer flex flex-col items-center gap-1.5 ${
-                      isSelected
-                        ? "shadow-md"
-                        : "border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 hover:-translate-y-0.5"
+                    className={`glass-tile group relative rounded-2xl p-2 text-left cursor-pointer flex flex-col items-center gap-1.5 ${
+                      isSelected ? "shadow-md" : ""
                     }`}
                     style={
                       isSelected
                         ? {
-                            backgroundColor: "rgba(var(--accent-rgb), 0.16)",
+                            backgroundColor: "rgba(var(--accent-rgb), 0.2)",
                             borderColor: "var(--accent-solid)",
+                            boxShadow: "0 10px 24px -8px rgba(var(--accent-rgb), 0.5)",
                           }
                         : undefined
                     }
@@ -406,7 +387,7 @@ export function StickerBrowser({
                   >
                     {isSelected && (
                       <span
-                        className="absolute top-1.5 right-1.5 w-5 h-5 rounded-full flex items-center justify-center shadow-xs"
+                        className="animate-sticker-pop absolute top-1.5 right-1.5 w-5 h-5 rounded-full flex items-center justify-center shadow-xs"
                         style={{
                           backgroundColor: "var(--accent-solid)",
                           color: "var(--accent-on-solid)",

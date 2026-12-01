@@ -247,18 +247,22 @@ export default function App() {
       style={themeTokens as React.CSSProperties}
       className="relative min-h-dvh flex flex-col overflow-x-clip transition-colors duration-300"
     >
-      {/* Dynamic Ambient Character Glow Backdrop */}
+      {/* Dynamic Ambient Character Aurora & Studio Grid Backdrop */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+        className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-studio-grid"
       >
         <div
-          className="absolute -top-32 left-1/4 w-[42rem] h-[42rem] rounded-full blur-[120px] opacity-25 dark:opacity-20 transition-colors duration-700"
+          className="animate-aurora-1 absolute -top-36 left-[12%] w-[44rem] h-[44rem] rounded-full blur-[110px] opacity-35 dark:opacity-28 transition-colors duration-700"
           style={{ backgroundColor: activeSticker.color }}
         />
         <div
-          className="absolute -bottom-40 right-1/5 w-[36rem] h-[36rem] rounded-full blur-[120px] opacity-20 dark:opacity-15 transition-colors duration-700"
+          className="animate-aurora-2 absolute -bottom-44 right-[10%] w-[40rem] h-[40rem] rounded-full blur-[120px] opacity-30 dark:opacity-24 transition-colors duration-700"
           style={{ backgroundColor: "var(--accent-solid)" }}
+        />
+        <div
+          className="animate-aurora-3 absolute top-1/3 left-1/2 -translate-x-1/2 w-[28rem] h-[28rem] rounded-full blur-[120px] opacity-20 dark:opacity-15 transition-colors duration-700"
+          style={{ backgroundColor: activeSticker.color }}
         />
       </div>
 
@@ -270,9 +274,12 @@ export default function App() {
         onOpenCredits={() => setCreditsOpen(true)}
       />
 
-      <main className="flex-1 w-full max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
-        <div className="flex flex-col lg:grid lg:grid-cols-12 gap-4 sm:gap-6 lg:items-start">
-          <div className="sticky top-0 z-20 -mx-3 px-3 sm:-mx-6 sm:px-6 pt-2 pb-1 bg-[var(--bg-base)] lg:bg-transparent lg:mx-0 lg:px-0 lg:pt-0 lg:pb-0 lg:top-6 lg:col-span-5">
+      <main className="studio-main flex-1 w-full max-w-6xl mx-auto studio-safe-x py-4 sm:py-6">
+        <div className="studio-grid flex flex-col lg:grid lg:grid-cols-12 gap-4 sm:gap-6 lg:items-start">
+          <div
+            className="studio-stage-col animate-glass-enter sticky top-0 z-20 -mx-3 px-3 sm:-mx-6 sm:px-6 pt-2 pb-1 bg-[var(--bg-base)] lg:bg-transparent lg:mx-0 lg:px-0 lg:pt-0 lg:pb-0 lg:top-6 lg:col-span-5"
+            style={{ animationDelay: "60ms" }}
+          >
             <StickerStage
               sticker={activeSticker}
               image={image}
@@ -291,7 +298,10 @@ export default function App() {
             />
           </div>
 
-          <div className="lg:col-span-7">
+          <div
+            className="animate-glass-enter lg:col-span-7"
+            style={{ animationDelay: "120ms" }}
+          >
             <EditorControls
               text={text}
               onTextChange={setText}

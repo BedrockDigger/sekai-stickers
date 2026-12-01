@@ -9,7 +9,7 @@ import {
   RefreshCw,
   Shuffle,
 } from "lucide-react";
-import { getUnitForCharacter } from "../data/units";
+import { formatCharacterName, getUnitForCharacter } from "../data/units";
 import {
   CANVAS_HEIGHT,
   CANVAS_WIDTH,
@@ -60,6 +60,7 @@ export function StickerStage({
     startY: number;
   } | null>(null);
   const [isDragging, setIsDragging] = useState(false);
+  const [shuffleTick, setShuffleTick] = useState(0);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -124,19 +125,26 @@ export function StickerStage({
     []
   );
 
+  const handleRandomClick = useCallback(() => {
+    setShuffleTick((t) => t + 1);
+    onRandomSticker();
+  }, [onRandomSticker]);
+
   const unit = getUnitForCharacter(sticker.character);
+  const charDisplayName = formatCharacterName(sticker.character);
 
   return (
     <section aria-label="Sticker preview and export">
-      <div className="glass-panel rounded-3xl p-2.5 sm:p-5 space-y-2.5 sm:space-y-4">
+      <div className="studio-stage-card glass-panel rounded-3xl p-2.5 sm:p-5 space-y-2.5 sm:space-y-4">
         {/* Active sticker header bar */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
             <div
-              className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border"
+              key={sticker.id}
+              className="animate-sticker-pop w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border transition-colors duration-300"
               style={{
-                backgroundColor: "rgba(var(--accent-rgb), 0.14)",
-                borderColor: "rgba(var(--accent-rgb), 0.35)",
+                backgroundColor: "rgba(var(--accent-rgb), 0.16)",
+                borderColor: "rgba(var(--accent-rgb), 0.42)",
               }}
             >
               <img
@@ -152,10 +160,11 @@ export function StickerStage({
               <p className="text-[11px] sm:text-xs text-[var(--text-secondary)] flex items-center gap-1.5 min-w-0 mt-0.5">
                 <span
                   className="w-2 h-2 rounded-full shrink-0"
-                  style={{ backgroundColor: unit.color }}
-                  aria-hidden="true"
+                  style={{ backgroundColor: "var(--accent-solid)" }}
                 />
-                <span className="truncate">{unit.name}</span>
+                <span className="truncate">
+                  {charDisplayName} · {unit.name}
+                </span>
               </p>
             </div>
           </div>
@@ -163,25 +172,24 @@ export function StickerStage({
           <div className="flex items-center gap-1.5 shrink-0">
             <button
               type="button"
-              onClick={onRandomSticker}
-              className="min-h-[40px] min-w-[40px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
+              onClick={handleRandomClick}
+              className="studio-action-btn glass-control min-h-[40px] min-w-[40px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
               title="Random sticker"
               aria-label="Pick a random sticker"
             >
-              <Shuffle className="w-4 h-4" />
-              <span className="hidden sm:inline">Random</span>
+              <Shuffle
+                key={shuffleTick}
+                className={`w-4 h-4 shrink-0 ${shuffleTick > 0 ? "animate-spin-once" : ""}`}
+              />
+              <span className="hidden sm:inline studio-landscape-hide">Random</span>
             </button>
 
             <button
               type="button"
               onClick={onOpenBrowser}
-              className="min-h-[40px] px-3 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold transition-opacity hover:opacity-90 cursor-pointer shadow-sm"
-              style={{
-                backgroundColor: "var(--accent-solid)",
-                color: "var(--accent-on-solid)",
-              }}
+              className="studio-action-btn glass-accent-btn min-h-[40px] px-3 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
             >
-              <Grid2x2 className="w-4 h-4" />
+              <Grid2x2 className="w-4 h-4 shrink-0" />
               <span>Browse</span>
             </button>
           </div>
@@ -190,10 +198,16 @@ export function StickerStage({
         {/* Sticker Canvas Stage */}
         <div className="relative flex justify-center">
           <div
-            className="relative w-full max-w-[196px] sm:max-w-[290px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-shadow duration-300"
+            className={`studio-canvas-frame relative w-full max-w-[196px] sm:max-w-[290px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-all duration-300 ${
+              isDragging ? "scale-[1.015]" : ""
+            }`}
             style={{
-              borderColor: "rgba(var(--accent-rgb), 0.4)",
-              boxShadow: "0 14px 36px -14px rgba(var(--accent-rgb), 0.35)",
+              borderColor: isDragging
+                ? "rgba(var(--accent-rgb), 0.78)"
+                : "rgba(var(--accent-rgb), 0.42)",
+              boxShadow: isDragging
+                ? "0 20px 44px -12px rgba(var(--accent-rgb), 0.52), inset 0 1px 0 0 var(--glass-highlight)"
+                : "0 14px 36px -14px rgba(var(--accent-rgb), 0.32), inset 0 1px 0 0 var(--glass-highlight)",
             }}
           >
             <canvas
@@ -209,12 +223,12 @@ export function StickerStage({
 
             {/* Loading shimmer overlay */}
             {imageLoading && !image && (
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/20 backdrop-blur-[2px]">
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/25 backdrop-blur-md">
                 <div
                   className="w-8 h-8 rounded-full border-2 border-t-transparent animate-spin"
                   style={{ borderColor: "var(--accent-solid)", borderTopColor: "transparent" }}
                 />
-                <span className="text-xs font-medium text-[var(--text-secondary)]">
+                <span className="text-xs font-medium text-white/90">
                   Loading sticker...
                 </span>
               </div>
@@ -222,7 +236,7 @@ export function StickerStage({
 
             {/* Image error fallback */}
             {imageError && (
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-4 text-center bg-black/40 backdrop-blur-sm">
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-4 text-center bg-black/45 backdrop-blur-md">
                 <AlertTriangle className="w-6 h-6 text-amber-400" />
                 <p className="text-xs font-medium text-white">
                   Failed to load sticker artwork
@@ -230,7 +244,7 @@ export function StickerStage({
                 <button
                   type="button"
                   onClick={onRetryImage}
-                  className="min-h-[36px] px-3 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                  className="min-h-[36px] px-3 rounded-lg bg-white/15 hover:bg-white/25 border border-white/20 text-white text-xs font-semibold flex items-center gap-1.5 cursor-pointer transition-colors"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
                   Retry
@@ -241,13 +255,19 @@ export function StickerStage({
             {/* Drag hint or live coordinate HUD */}
             {!imageError && (
               <div className="pointer-events-none absolute bottom-2 left-2 right-2 flex items-center justify-between text-[10px] font-medium">
-                <span className="px-2 py-0.5 rounded-full bg-black/55 text-white/90 backdrop-blur-md flex items-center gap-1">
+                <span
+                  className={`px-2 py-0.5 rounded-full backdrop-blur-xl border text-white/95 flex items-center gap-1 transition-colors duration-200 ${
+                    isDragging
+                      ? "bg-black/65 border-white/30"
+                      : "bg-black/45 border-white/15"
+                  }`}
+                >
                   <Move className="w-3 h-3" />
                   {isDragging
                     ? `X: ${renderOptions.x} · Y: ${renderOptions.y}`
                     : "Drag text"}
                 </span>
-                <span className="px-2 py-0.5 rounded-full bg-black/55 text-white/80 backdrop-blur-md tabular-nums">
+                <span className="px-2 py-0.5 rounded-full bg-black/45 border border-white/15 text-white/90 backdrop-blur-xl tabular-nums">
                   {exportScale === 2 ? "592×512" : "296×256"}
                 </span>
               </div>
@@ -256,19 +276,25 @@ export function StickerStage({
         </div>
 
         {/* Export & Actions Bar */}
-        <div className="flex flex-wrap items-center gap-2">
-          {/* 1x / 2x Resolution Toggle */}
+        <div className="studio-export-bar flex flex-wrap items-center gap-2">
+          {/* Animated 1x / 2x Resolution Toggle */}
           <div
-            className="inline-flex rounded-xl p-1 border border-[var(--glass-border)] bg-[var(--surface-muted)] shrink-0"
+            className="glass-control relative grid grid-cols-2 rounded-xl p-1 shrink-0"
             role="group"
             aria-label="Export resolution"
           >
+            <span
+              aria-hidden="true"
+              className={`absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-lg bg-white/85 dark:bg-white/18 border border-white/40 dark:border-white/15 shadow-xs transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                exportScale === 2 ? "translate-x-full" : "translate-x-0"
+              }`}
+            />
             <button
               type="button"
               onClick={() => onExportScaleChange(1)}
-              className={`min-h-[36px] px-2.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[36px] px-3 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                 exportScale === 1
-                  ? "bg-white/90 text-slate-900 dark:bg-white/15 dark:text-white shadow-xs"
+                  ? "text-slate-900 dark:text-white"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -277,9 +303,9 @@ export function StickerStage({
             <button
               type="button"
               onClick={() => onExportScaleChange(2)}
-              className={`min-h-[36px] px-2.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[36px] px-2.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                 exportScale === 2
-                  ? "bg-white/90 text-slate-900 dark:bg-white/15 dark:text-white shadow-xs"
+                  ? "text-slate-900 dark:text-white"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -287,21 +313,21 @@ export function StickerStage({
             </button>
           </div>
 
-          <div className="flex-1 flex items-center gap-2 min-w-[180px]">
+          <div className="studio-export-actions flex-1 flex items-center gap-2 min-w-[216px]">
             <button
               type="button"
               onClick={onCopy}
               disabled={!image}
-              className="flex-1 min-h-[44px] px-3 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 disabled:opacity-45 transition-colors cursor-pointer"
+              className="studio-action-btn glass-control flex-[0.85] min-h-[44px] px-3 rounded-xl flex items-center justify-center gap-1.5 text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
               {copiedRecently ? (
                 <>
-                  <Check className="w-4 h-4 text-emerald-400" />
+                  <Check className="w-4 h-4 shrink-0 text-emerald-400 animate-sticker-pop" />
                   <span>Copied!</span>
                 </>
               ) : (
                 <>
-                  <Copy className="w-4 h-4" />
+                  <Copy className="w-4 h-4 shrink-0" />
                   <span>Copy</span>
                 </>
               )}
@@ -311,13 +337,9 @@ export function StickerStage({
               type="button"
               onClick={onDownload}
               disabled={!image}
-              className="flex-1 min-h-[44px] px-3 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold disabled:opacity-45 transition-opacity hover:opacity-90 cursor-pointer shadow-sm"
-              style={{
-                backgroundColor: "var(--accent-solid)",
-                color: "var(--accent-on-solid)",
-              }}
+              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[44px] px-3.5 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
-              <Download className="w-4 h-4" />
+              <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>Download</span>
             </button>
           </div>

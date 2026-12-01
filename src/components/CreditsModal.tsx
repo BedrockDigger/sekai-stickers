@@ -38,6 +38,12 @@ const CONTRIBUTORS = [
     url: "https://github.com/TheOriginalAyaka/sekai-stickers/graphs/contributors",
     avatar: "https://avatars.githubusercontent.com/u/583231",
   },
+  {
+    name: "Antigravity",
+    role: "Glassmorphic UI/UX redesign & Vite/TS modernization",
+    url: "https://deepmind.google/",
+    avatar: null,
+  },
 ];
 
 export default function CreditsModal({ open, onClose }: CreditsModalProps) {
@@ -54,17 +60,17 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
+      className="animate-backdrop-fade fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/65 backdrop-blur-md"
       role="dialog"
       aria-modal="true"
       aria-labelledby="credits-modal-title"
       onClick={onClose}
     >
       <div
-        className="glass-modal w-full max-w-lg rounded-3xl overflow-hidden flex flex-col max-h-[88dvh]"
+        className="animate-modal-pop glass-modal w-full max-w-lg rounded-3xl overflow-hidden flex flex-col max-h-[88dvh]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between px-5 py-4 border-b border-[var(--glass-border)]">
+        <div className="flex items-center justify-between px-5 py-4 border-b border-[var(--glass-border-subtle)]">
           <div className="flex items-center gap-2">
             <Sparkles
               className="w-5 h-5"
@@ -77,7 +83,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[40px] min-w-[40px] rounded-xl flex items-center justify-center hover:bg-black/10 dark:hover:bg-white/10 transition-colors cursor-pointer"
+            className="glass-control min-h-[40px] min-w-[40px] rounded-xl flex items-center justify-center cursor-pointer"
             aria-label="Close credits dialog"
           >
             <X className="w-5 h-5" />
@@ -90,10 +96,10 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
               Maintained by
             </h3>
             <div
-              className="p-3.5 rounded-2xl border"
+              className="p-3.5 rounded-2xl border backdrop-blur-md shadow-[inset_0_1px_0_0_var(--glass-highlight)]"
               style={{
-                backgroundColor: "rgba(var(--accent-rgb), 0.1)",
-                borderColor: "rgba(var(--accent-rgb), 0.35)",
+                backgroundColor: "rgba(var(--accent-rgb), 0.12)",
+                borderColor: "rgba(var(--accent-rgb), 0.4)",
               }}
             >
               <div className="flex items-center gap-3">
@@ -133,7 +139,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                   href="https://github.com/BedrockDigger"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                  className="glass-control inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium"
                 >
                   <Github className="w-3.5 h-3.5 shrink-0" />
                   <span>GitHub: @BedrockDigger</span>
@@ -142,7 +148,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                   href="https://x.com/er1caceae"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                  className="glass-control inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium"
                 >
                   <svg
                     viewBox="0 0 24 24"
@@ -157,7 +163,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                   href="https://t.me/BedrockDigger"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                  className="glass-control inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium"
                 >
                   <Send className="w-3.5 h-3.5 shrink-0" />
                   <span>Telegram: @BedrockDigger</span>
@@ -177,21 +183,34 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-3 p-2.5 rounded-2xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                    className="group glass-control flex items-center gap-3 p-2.5 rounded-2xl"
                   >
-                    <img
-                      src={item.avatar}
-                      alt={item.name}
-                      className="w-10 h-10 rounded-full object-cover bg-black/20 shrink-0"
-                      loading="lazy"
-                    />
+                    {item.avatar ? (
+                      <img
+                        src={item.avatar}
+                        alt={item.name}
+                        className="w-10 h-10 rounded-full object-cover bg-black/20 shrink-0"
+                        loading="lazy"
+                      />
+                    ) : (
+                      <div
+                        className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 border"
+                        style={{
+                          backgroundColor: "rgba(var(--accent-rgb), 0.18)",
+                          borderColor: "rgba(var(--accent-rgb), 0.45)",
+                          color: "var(--accent-text)",
+                        }}
+                      >
+                        <Sparkles className="w-5 h-5" />
+                      </div>
+                    )}
                     <div className="min-w-0 flex-1">
                       <p className="text-sm font-semibold truncate">{item.name}</p>
                       <p className="text-xs text-[var(--text-secondary)] truncate">
                         {item.role}
                       </p>
                     </div>
-                    <ExternalLink className="w-4 h-4 text-[var(--text-secondary)] shrink-0" />
+                    <ExternalLink className="w-4 h-4 text-[var(--text-secondary)] shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
                 </li>
               ))}
@@ -207,7 +226,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                 href="https://github.com/BedrockDigger/sekai-stickers"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-2xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
               >
                 <Github className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">
@@ -222,7 +241,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                 href="https://github.com/TheOriginalAyaka/sekai-stickers"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-2xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
               >
                 <Github className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">
@@ -237,7 +256,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                 href="https://erica.moe/@er1kaceae"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-2xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
               >
                 <Sparkles className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">
@@ -252,7 +271,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                 href="http://link.ayaka.one/stbot"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3 p-3 rounded-2xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
               >
                 <MessageSquare className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">
@@ -265,7 +284,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
             </div>
           </section>
 
-          <div className="pt-2 border-t border-[var(--glass-border)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-secondary)]">
+          <div className="pt-2 border-t border-[var(--glass-border-subtle)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-secondary)]">
             <div className="flex items-center gap-3">
               <a
                 href="/bot-tos.html"
@@ -287,11 +306,7 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
             <button
               type="button"
               onClick={onClose}
-              className="min-h-[40px] px-4 rounded-xl font-semibold cursor-pointer transition-opacity hover:opacity-90"
-              style={{
-                backgroundColor: "var(--accent-solid)",
-                color: "var(--accent-on-solid)",
-              }}
+              className="glass-accent-btn min-h-[40px] px-4 rounded-xl font-semibold cursor-pointer"
             >
               Close
             </button>

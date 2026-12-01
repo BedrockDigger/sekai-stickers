@@ -62,12 +62,12 @@ function SliderRow({
             <button
               type="button"
               onClick={quickAction.onClick}
-              className="text-[11px] font-medium px-2 py-0.5 rounded-md bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 text-[var(--text-secondary)] cursor-pointer transition-colors"
+              className="glass-control text-[11px] font-medium px-2 py-0.5 rounded-md text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
             >
               {quickAction.label}
             </button>
           )}
-          <span className="text-xs font-semibold tabular-nums px-2 py-0.5 rounded-md bg-[var(--surface-muted)] border border-[var(--glass-border)] min-w-[3.25rem] text-center">
+          <span className="glass-control text-xs font-semibold tabular-nums px-2 py-0.5 rounded-md min-w-[3.25rem] text-center">
             {displayValue}
           </span>
         </div>
@@ -111,13 +111,16 @@ function ToggleSwitch({ id, checked, onChange, label, description }: ToggleSwitc
         role="switch"
         aria-checked={checked}
         onClick={() => onChange(!checked)}
-        className="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border border-[var(--glass-border)] transition-colors cursor-pointer"
+        className="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border border-[var(--glass-border)] transition-all duration-200 cursor-pointer"
         style={{
           backgroundColor: checked ? "var(--accent-solid)" : "var(--surface-muted)",
+          boxShadow: checked
+            ? "0 4px 14px -2px rgba(var(--accent-rgb), 0.55), inset 0 1px 0 rgba(255,255,255,0.3)"
+            : "inset 0 1px 2px rgba(0,0,0,0.18)",
         }}
       >
         <span
-          className={`inline-block h-5 w-5 rounded-full bg-white shadow-sm transition-transform ${
+          className={`inline-block h-5 w-5 rounded-full bg-white shadow-sm transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
             checked ? "translate-x-6" : "translate-x-1"
           }`}
         />
@@ -192,9 +195,10 @@ export function EditorControls({
               <span>Sticker Text</span>
               {isMultiline && (
                 <span
-                  className="text-[11px] font-semibold px-2 py-0.5 rounded-full tabular-nums"
+                  className="animate-sticker-pop text-[11px] font-semibold px-2 py-0.5 rounded-full tabular-nums border"
                   style={{
                     backgroundColor: "rgba(var(--accent-rgb), 0.16)",
+                    borderColor: "rgba(var(--accent-rgb), 0.35)",
                     color: "var(--accent-text)",
                   }}
                 >
@@ -202,24 +206,24 @@ export function EditorControls({
                 </span>
               )}
             </label>
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-1.5 shrink-0">
               <button
                 type="button"
                 onClick={handleInsertNewLine}
-                className="text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-1 rounded-lg hover:bg-[var(--surface-muted)] cursor-pointer transition-colors"
+                className="glass-control text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2.5 py-1 rounded-lg cursor-pointer whitespace-nowrap"
                 title="Insert a new line"
               >
-                <CornerDownLeft className="w-3.5 h-3.5" />
-                New line
+                <CornerDownLeft className="w-3.5 h-3.5 shrink-0" />
+                <span>New line</span>
               </button>
               {text.length > 0 && (
                 <button
                   type="button"
                   onClick={() => onTextChange("")}
-                  className="text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-1 rounded-lg hover:bg-[var(--surface-muted)] cursor-pointer transition-colors"
+                  className="glass-control text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2.5 py-1 rounded-lg cursor-pointer whitespace-nowrap"
                 >
-                  <Eraser className="w-3.5 h-3.5" />
-                  Clear
+                  <Eraser className="w-3.5 h-3.5 shrink-0" />
+                  <span>Clear</span>
                 </button>
               )}
             </div>
@@ -233,7 +237,7 @@ export function EditorControls({
             value={text}
             onChange={(e) => onTextChange(e.target.value)}
             placeholder="Type your sticker caption (press Enter for a new line)..."
-            className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--surface-muted)] border border-[var(--glass-border)] focus:outline-none focus:ring-2 transition-shadow resize-y min-h-[68px]"
+            className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] focus:outline-none focus:ring-2 transition-all resize-y min-h-[68px]"
             style={{
               // @ts-expect-error CSS custom property for Tailwind ring color
               "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
@@ -249,7 +253,7 @@ export function EditorControls({
           />
         </div>
 
-        <hr className="border-[var(--glass-border)]" />
+        <hr className="border-[var(--glass-border-subtle)]" />
 
         {/* Typography & Color */}
         <div className="space-y-3">
@@ -267,7 +271,7 @@ export function EditorControls({
             onChange={onFontSizeChange}
           />
 
-          <div className={isMultiline ? "" : "opacity-75"}>
+          <div className={isMultiline ? "transition-opacity duration-200" : "opacity-75 transition-opacity duration-200"}>
             <SliderRow
               id="line-spacing-slider"
               label={isMultiline ? "Line spacing" : "Line spacing (multiline)"}
@@ -297,7 +301,7 @@ export function EditorControls({
                 <button
                   type="button"
                   onClick={() => onTextColorChange(officialColor)}
-                  className="min-h-[34px] px-2.5 rounded-lg text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 flex items-center gap-1.5 cursor-pointer transition-colors"
+                  className="glass-control min-h-[34px] px-2.5 rounded-lg text-xs font-medium flex items-center gap-1.5 cursor-pointer"
                   title="Restore character's official color"
                 >
                   <span
@@ -309,7 +313,7 @@ export function EditorControls({
               )}
               <label
                 htmlFor="text-color-picker"
-                className="min-h-[36px] px-2.5 rounded-xl border border-[var(--glass-border)] bg-[var(--surface-muted)] flex items-center gap-2 cursor-pointer"
+                className="glass-control min-h-[36px] px-2.5 rounded-xl flex items-center gap-2 cursor-pointer"
               >
                 <input
                   id="text-color-picker"
@@ -324,7 +328,7 @@ export function EditorControls({
           </div>
         </div>
 
-        <hr className="border-[var(--glass-border)]" />
+        <hr className="border-[var(--glass-border-subtle)]" />
 
         {/* Position & Transform */}
         <div className="space-y-3">
@@ -382,30 +386,38 @@ export function EditorControls({
               description="Bend caption along a smooth arc"
             />
 
-            {curved && (
-              <div className="p-3 rounded-2xl bg-[var(--surface-muted)] border border-[var(--glass-border)]">
-                <SliderRow
-                  id="curve-strength-slider"
-                  label="Curve strength"
-                  value={curveStrength}
-                  min={-100}
-                  max={100}
-                  displayValue={
-                    curveStrength === 0
-                      ? "Flat"
-                      : curveStrength > 0
-                        ? `Arch +${curveStrength}`
-                        : `Smile ${curveStrength}`
-                  }
-                  onChange={onCurveStrengthChange}
-                  quickAction={
-                    curveStrength !== 45
-                      ? { label: "Default", onClick: () => onCurveStrengthChange(45) }
-                      : undefined
-                  }
-                />
+            {/* Smooth CSS Grid Accordion Reveal for Curve Strength */}
+            <div
+              className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                curved ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0 pointer-events-none"
+              }`}
+              aria-hidden={!curved}
+            >
+              <div className="overflow-hidden">
+                <div className="p-3 rounded-2xl bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)]">
+                  <SliderRow
+                    id="curve-strength-slider"
+                    label="Curve strength"
+                    value={curveStrength}
+                    min={-100}
+                    max={100}
+                    displayValue={
+                      curveStrength === 0
+                        ? "Flat"
+                        : curveStrength > 0
+                          ? `Arch +${curveStrength}`
+                          : `Smile ${curveStrength}`
+                    }
+                    onChange={onCurveStrengthChange}
+                    quickAction={
+                      curveStrength !== 45
+                        ? { label: "Default", onClick: () => onCurveStrengthChange(45) }
+                        : undefined
+                    }
+                  />
+                </div>
               </div>
-            )}
+            </div>
           </div>
         </div>
 
@@ -418,9 +430,9 @@ export function EditorControls({
           <button
             type="button"
             onClick={onResetDefaults}
-            className="w-full sm:w-auto min-h-[42px] px-4 rounded-xl border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer transition-colors"
+            className="group glass-control w-full sm:w-auto min-h-[42px] px-4 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
           >
-            <RotateCcw className="w-4 h-4" />
+            <RotateCcw className="w-4 h-4 transition-transform duration-300 group-hover:-rotate-90" />
             <span>Reset to sticker defaults</span>
           </button>
         </div>

@@ -17,12 +17,16 @@ export function ToastContainer({ toasts }: ToastProps) {
       {toasts.map((toast) => (
         <div
           key={toast.id}
-          className="glass-modal rounded-xl px-4 py-3 flex items-center gap-2.5 text-sm font-medium pointer-events-auto"
+          className="animate-toast-in glass-modal rounded-2xl px-4 py-3 flex items-center gap-2.5 text-sm font-medium pointer-events-auto"
           style={{
             borderColor:
               toast.type === "error"
-                ? "rgba(239, 68, 68, 0.45)"
-                : "rgba(var(--accent-rgb), 0.45)",
+                ? "rgba(239, 68, 68, 0.55)"
+                : "rgba(var(--accent-rgb), 0.55)",
+            boxShadow:
+              toast.type === "error"
+                ? "0 14px 32px -10px rgba(239, 68, 68, 0.45), inset 0 1px 0 0 var(--glass-highlight)"
+                : "0 14px 32px -10px rgba(var(--accent-rgb), 0.45), inset 0 1px 0 0 var(--glass-highlight)",
           }}
         >
           {toast.type === "error" ? (
