@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { ExternalLink, Github, MessageSquare, Send, Sparkles, X } from "lucide-react";
+import { AtSign, ExternalLink, Github, MessageSquare, Send, Sparkles, X } from "lucide-react";
 
 interface CreditsModalProps {
   open: boolean;
@@ -168,6 +168,15 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
                   <Send className="w-3.5 h-3.5 shrink-0" />
                   <span>Telegram: @BedrockDigger</span>
                 </a>
+                <a
+                  href="https://erica.moe/@er1kaceae"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="glass-control inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium"
+                >
+                  <AtSign className="w-3.5 h-3.5 shrink-0" />
+                  <span>Fediverse: @er1kaceae@erica.moe</span>
+                </a>
               </div>
             </div>
           </section>
@@ -253,25 +262,10 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
               </a>
 
               <a
-                href="https://erica.moe/@er1kaceae"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
-              >
-                <Sparkles className="w-5 h-5 shrink-0" />
-                <div className="min-w-0">
-                  <p className="text-sm font-semibold">Tweaked by</p>
-                  <p className="text-xs text-[var(--text-secondary)] truncate">
-                    @er1kaceae@erica.moe
-                  </p>
-                </div>
-              </a>
-
-              <a
                 href="http://link.ayaka.one/stbot"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="glass-control flex items-center gap-3 p-3 rounded-2xl"
+                className="glass-control sm:col-span-2 flex items-center gap-3 p-3 rounded-2xl"
               >
                 <MessageSquare className="w-5 h-5 shrink-0" />
                 <div className="min-w-0">

@@ -343,17 +343,6 @@ export default function App() {
             Ayaka and others
           </button>
           <span>·</span>
-          <span>tweaked by</span>
-          <a
-            href="https://erica.moe/@er1kaceae"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium hover:underline"
-            style={{ color: "var(--accent-text)" }}
-          >
-            @er1kaceae@erica.moe
-          </a>
-          <span>·</span>
           <span>maintained by</span>
           <a
             href="https://github.com/BedrockDigger"
@@ -364,6 +353,19 @@ export default function App() {
           >
             @BedrockDigger
           </a>
+          <span>
+            (
+            <a
+              href="https://erica.moe/@er1kaceae"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium hover:underline"
+              style={{ color: "var(--accent-text)" }}
+            >
+              @er1kaceae@erica.moe
+            </a>
+            )
+          </span>
           <span>·</span>
           <a
             href="/bot-tos.html"
