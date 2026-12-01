@@ -1,8 +1,6 @@
-body {
-  margin: 0;
-  padding: 0;
-  background-color: #212121;
-}
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 @font-face {
   font-family: "YurukaStd";
@@ -18,4 +16,161 @@ body {
     local("SSFangTangTi"),
     url(./fonts/ShangShouFangTangTi.woff2) format("woff2");
   font-display: swap;
+}
+
+:root {
+  --bg-base: #f4f6fb;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.96);
+  --glass-border: rgba(15, 23, 42, 0.1);
+  --surface-muted: rgba(15, 23, 42, 0.05);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --checker-a: rgba(15, 23, 42, 0.045);
+  --checker-b: rgba(255, 255, 255, 0.65);
+  --accent-hex: #ff66bb;
+  --accent-rgb: 255, 102, 187;
+  --accent-text: #a11764;
+  --accent-solid: #d9469b;
+  --accent-on-solid: #ffffff;
+}
+
+html.dark {
+  --bg-base: #0b0e15;
+  --glass-bg: rgba(18, 22, 33, 0.68);
+  --glass-bg-strong: rgba(14, 18, 28, 0.96);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --surface-muted: rgba(255, 255, 255, 0.06);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --checker-a: rgba(255, 255, 255, 0.05);
+  --checker-b: rgba(0, 0, 0, 0.18);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: "YurukaStd", "SSFangTangTi", "Plus Jakarta Sans", sans-serif;
+}
+
+.glass-panel {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 12px 32px -12px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-modal {
+  background-color: var(--glass-bg-strong);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.45);
+}
+
+.sticker-checkerboard {
+  background-color: var(--checker-b);
+  background-image:
+    linear-gradient(45deg, var(--checker-a) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--checker-a) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--checker-a) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--checker-a) 75%);
+  background-size: 20px 20px;
+  background-position:
+    0 0,
+    0 10px,
+    10px -10px,
+    -10px 0;
+}
+
+/* Custom Range Sliders */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 36px;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+
+input[type="range"].studio-slider:focus {
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--glass-border);
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--accent-solid);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(var(--accent-rgb), 0.45);
+  margin-top: -8px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"].studio-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.1);
+}
+
+input[type="range"].studio-slider:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+input[type="range"].studio-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--glass-border);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--accent-solid);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(var(--accent-rgb), 0.45);
+  transition: transform 0.15s ease;
+}
+
+/* Subtle custom scrollbars for browser sheet */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

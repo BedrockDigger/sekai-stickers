@@ -1,21 +1,22 @@
-# pull official base image
-FROM node:20-alpine
+# Stage 1: Build the application
+FROM node:20-alpine AS builder
 
-# set working directory
 WORKDIR /app
 
-# add `/app/node_modules/.bin` to $PATH
-ENV PATH /app/node_modules/.bin:$PATH
+COPY package.json package-lock.json ./
+RUN npm ci
 
-# install app dependencies
-COPY public package.json package-lock.json ./
-RUN npm install --silent
-RUN npm install react-scripts serve -g --silent
-
-# add app
-COPY . ./
-
+COPY . .
 RUN npm run build
 
-# start app
-CMD ["serve", "-s",  "-l", "2048", "/app/build"]
+# Stage 2: Serve static output
+FROM node:20-alpine
+
+WORKDIR /app
+
+RUN npm install -g serve --silent
+COPY --from=builder /app/build /app/build
+
+EXPOSE 2048
+
+CMD ["serve", "-s", "-l", "2048", "/app/build"]
