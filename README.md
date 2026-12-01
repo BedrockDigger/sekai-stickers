@@ -26,17 +26,17 @@
 
 ## About
 
-This is a modernized and actively maintained version of the Project Sekai Stickers web application, built with **Vite**, **React 19**, **TypeScript**, and **Tailwind CSS**. It features a dynamic character-themed glassmorphic studio UI (dark & light modes), direct canvas pointer dragging, unit/character filtering across all 359 stickers, and 1× / 2× HD PNG export.
+This is a modernized and actively maintained version of the Project Sekai Stickers web application, built with **Vite**, **React 19**, **TypeScript**, and **Tailwind CSS**. It features a dynamic character-themed glassmorphic studio UI (dark & light modes), direct canvas pointer dragging, unit/character filtering across all 786 stickers, and 1× / 2× HD PNG export.
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=BedrockDigger&repo=sekai-stickers&theme=tokyonight&show_owner=true&hide_border=true)](https://github.com/BedrockDigger/sekai-stickers)
 
 ## <img src="https://cdn.discordapp.com/emojis/859424401186095114.png" width="20px" height="20px"> Features
 
-- **359 Stamps Across 6 Units & 26 Characters**: Browse with unit tabs, character filter pills, instant search, or the Random button.
+- **786 Stamps Across 6 Units & 26 Characters**: Browse with unit tabs, character filter pills, instant search, or the Random button.
 - **Dynamic Character-Themed Glassmorphic UI**: Automatically adapts accent glows and WCAG-accessible controls to each character's signature color in both Dark and Light modes.
 - **Interactive Studio Controls**:
   - Direct **drag-to-move text** on the canvas (mouse & touch) synced with X/Y sliders
-  - Multiline text with **Keep text on sticker switch** toggle
+  - Multiline text with one-click **New line** button, automatic font-proportional line spacing, and **Keep text on sticker switch** toggle
   - Font size, line spacing, rotation (`-180°` to `+180°`), text color override, and centered **Curved Text** with curvature slider
   - **1× (`296×256`)** and **2× HD (`592×512`)** transparent PNG Copy & Download
 - **Responsive Design**: 2-column desktop studio and sticky-preview mobile layout with bottom-sheet sticker browser.
@@ -60,6 +60,7 @@ npm run build     # Build production bundle into ./build
 ## ✨ Credits
 
 - Original stickers from [Reddit](https://www.reddit.com/r/ProjectSekai/comments/x1h4v1/after_an_ungodly_amount_of_time_i_finally_made/)
+- Additional stamps from [auto-sekai-retriever](https://github.com/Troverld/auto-sekai-retriever)
 - Cropped images by [Modder4869](https://github.com/Modder4869)
 - Original Website by [TheOriginalAyaka](https://github.com/TheOriginalAyaka)
 - Forked, maintained, and modernized by [BedrockDigger](https://github.com/BedrockDigger)

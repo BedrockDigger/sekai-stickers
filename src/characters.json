@@ -182,6 +182,230 @@
     }
   },
   {
+    "id": "375",
+    "name": "Airi 17",
+    "character": "airi",
+    "img": "airi/Airi_17.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "376",
+    "name": "Airi 18",
+    "character": "airi",
+    "img": "airi/Airi_18.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "380",
+    "name": "Airi 19",
+    "character": "airi",
+    "img": "airi/Airi_19.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "381",
+    "name": "Airi 20",
+    "character": "airi",
+    "img": "airi/Airi_20.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "382",
+    "name": "Airi 21",
+    "character": "airi",
+    "img": "airi/Airi_21.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "383",
+    "name": "Airi 22",
+    "character": "airi",
+    "img": "airi/Airi_22.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "384",
+    "name": "Airi 23",
+    "character": "airi",
+    "img": "airi/Airi_23.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "385",
+    "name": "Airi 24",
+    "character": "airi",
+    "img": "airi/Airi_24.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "386",
+    "name": "Airi 25",
+    "character": "airi",
+    "img": "airi/Airi_25.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "387",
+    "name": "Airi 26",
+    "character": "airi",
+    "img": "airi/Airi_26.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "388",
+    "name": "Airi 27",
+    "character": "airi",
+    "img": "airi/Airi_27.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "389",
+    "name": "Airi 28",
+    "character": "airi",
+    "img": "airi/Airi_28.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "390",
+    "name": "Airi 29",
+    "character": "airi",
+    "img": "airi/Airi_29.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "391",
+    "name": "Airi 30",
+    "character": "airi",
+    "img": "airi/Airi_30.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "392",
+    "name": "Airi 31",
+    "character": "airi",
+    "img": "airi/Airi_31.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "393",
+    "name": "Airi 32",
+    "character": "airi",
+    "img": "airi/Airi_32.png",
+    "color": "#FB8AAC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "19",
     "name": "Akito 01",
     "character": "akito",
@@ -354,6 +578,216 @@
     "name": "Akito 16",
     "character": "akito",
     "img": "akito/Akito_16.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "394",
+    "name": "Akito 17",
+    "character": "akito",
+    "img": "akito/Akito_17.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "395",
+    "name": "Akito 18",
+    "character": "akito",
+    "img": "akito/Akito_18.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "396",
+    "name": "Akito 19",
+    "character": "akito",
+    "img": "akito/Akito_19.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "397",
+    "name": "Akito 20",
+    "character": "akito",
+    "img": "akito/Akito_20.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "398",
+    "name": "Akito 21",
+    "character": "akito",
+    "img": "akito/Akito_21.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "399",
+    "name": "Akito 22",
+    "character": "akito",
+    "img": "akito/Akito_22.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "400",
+    "name": "Akito 23",
+    "character": "akito",
+    "img": "akito/Akito_23.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "401",
+    "name": "Akito 24",
+    "character": "akito",
+    "img": "akito/Akito_24.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "402",
+    "name": "Akito 25",
+    "character": "akito",
+    "img": "akito/Akito_25.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "403",
+    "name": "Akito 26",
+    "character": "akito",
+    "img": "akito/Akito_26.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "404",
+    "name": "Akito 27",
+    "character": "akito",
+    "img": "akito/Akito_27.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "405",
+    "name": "Akito 28",
+    "character": "akito",
+    "img": "akito/Akito_28.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "406",
+    "name": "Akito 29",
+    "character": "akito",
+    "img": "akito/Akito_29.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "407",
+    "name": "Akito 30",
+    "character": "akito",
+    "img": "akito/Akito_30.png",
+    "color": "#FF7722",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "408",
+    "name": "Akito 31",
+    "character": "akito",
+    "img": "akito/Akito_31.png",
     "color": "#FF7722",
     "defaultText": {
       "text": "something",
@@ -546,6 +980,244 @@
     }
   },
   {
+    "id": "409",
+    "name": "An 17",
+    "character": "an",
+    "img": "an/An_17.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "410",
+    "name": "An 18",
+    "character": "an",
+    "img": "an/An_18.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "411",
+    "name": "An 19",
+    "character": "an",
+    "img": "an/An_19.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "412",
+    "name": "An 20",
+    "character": "an",
+    "img": "an/An_20.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "413",
+    "name": "An 21",
+    "character": "an",
+    "img": "an/An_21.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "414",
+    "name": "An 22",
+    "character": "an",
+    "img": "an/An_22.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "415",
+    "name": "An 23",
+    "character": "an",
+    "img": "an/An_23.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "416",
+    "name": "An 24",
+    "character": "an",
+    "img": "an/An_24.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "417",
+    "name": "An 25",
+    "character": "an",
+    "img": "an/An_25.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "418",
+    "name": "An 26",
+    "character": "an",
+    "img": "an/An_26.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "419",
+    "name": "An 27",
+    "character": "an",
+    "img": "an/An_27.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "420",
+    "name": "An 28",
+    "character": "an",
+    "img": "an/An_28.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "421",
+    "name": "An 29",
+    "character": "an",
+    "img": "an/An_29.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "422",
+    "name": "An 30",
+    "character": "an",
+    "img": "an/An_30.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "423",
+    "name": "An 31",
+    "character": "an",
+    "img": "an/An_31.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "424",
+    "name": "An 32",
+    "character": "an",
+    "img": "an/An_32.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "425",
+    "name": "An 33",
+    "character": "an",
+    "img": "an/An_33.png",
+    "color": "#00BADC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "50",
     "name": "Emu 01",
     "character": "emu",
@@ -718,6 +1390,202 @@
     "name": "Emu 16",
     "character": "emu",
     "img": "emu/Emu_16.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "426",
+    "name": "Emu 17",
+    "character": "emu",
+    "img": "emu/Emu_17.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "427",
+    "name": "Emu 18",
+    "character": "emu",
+    "img": "emu/Emu_18.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "428",
+    "name": "Emu 19",
+    "character": "emu",
+    "img": "emu/Emu_19.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "429",
+    "name": "Emu 20",
+    "character": "emu",
+    "img": "emu/Emu_20.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "430",
+    "name": "Emu 21",
+    "character": "emu",
+    "img": "emu/Emu_21.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "431",
+    "name": "Emu 22",
+    "character": "emu",
+    "img": "emu/Emu_22.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "432",
+    "name": "Emu 23",
+    "character": "emu",
+    "img": "emu/Emu_23.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "433",
+    "name": "Emu 24",
+    "character": "emu",
+    "img": "emu/Emu_24.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "434",
+    "name": "Emu 25",
+    "character": "emu",
+    "img": "emu/Emu_25.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "435",
+    "name": "Emu 26",
+    "character": "emu",
+    "img": "emu/Emu_26.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "436",
+    "name": "Emu 27",
+    "character": "emu",
+    "img": "emu/Emu_27.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "437",
+    "name": "Emu 28",
+    "character": "emu",
+    "img": "emu/Emu_28.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "438",
+    "name": "Emu 29",
+    "character": "emu",
+    "img": "emu/Emu_29.png",
+    "color": "#FF66BB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "439",
+    "name": "Emu 30",
+    "character": "emu",
+    "img": "emu/Emu_30.png",
     "color": "#FF66BB",
     "defaultText": {
       "text": "something",
@@ -910,6 +1778,230 @@
     }
   },
   {
+    "id": "377",
+    "name": "Ena 17",
+    "character": "ena",
+    "img": "ena/Ena_17.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "378",
+    "name": "Ena 18",
+    "character": "ena",
+    "img": "ena/Ena_18.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "379",
+    "name": "Ena 19",
+    "character": "ena",
+    "img": "ena/Ena_19.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "440",
+    "name": "Ena 20",
+    "character": "ena",
+    "img": "ena/Ena_20.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "441",
+    "name": "Ena 21",
+    "character": "ena",
+    "img": "ena/Ena_21.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "442",
+    "name": "Ena 22",
+    "character": "ena",
+    "img": "ena/Ena_22.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "443",
+    "name": "Ena 23",
+    "character": "ena",
+    "img": "ena/Ena_23.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "444",
+    "name": "Ena 24",
+    "character": "ena",
+    "img": "ena/Ena_24.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "445",
+    "name": "Ena 25",
+    "character": "ena",
+    "img": "ena/Ena_25.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "446",
+    "name": "Ena 26",
+    "character": "ena",
+    "img": "ena/Ena_26.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "447",
+    "name": "Ena 27",
+    "character": "ena",
+    "img": "ena/Ena_27.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "448",
+    "name": "Ena 28",
+    "character": "ena",
+    "img": "ena/Ena_28.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "449",
+    "name": "Ena 29",
+    "character": "ena",
+    "img": "ena/Ena_29.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "450",
+    "name": "Ena 30",
+    "character": "ena",
+    "img": "ena/Ena_30.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "451",
+    "name": "Ena 31",
+    "character": "ena",
+    "img": "ena/Ena_31.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "452",
+    "name": "Ena 32",
+    "character": "ena",
+    "img": "ena/Ena_32.png",
+    "color": "#B18F6C",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "81",
     "name": "Haruka 01",
     "character": "Haruka",
@@ -1082,6 +2174,230 @@
     "name": "Haruka 16",
     "character": "Haruka",
     "img": "Haruka/Haruka_16.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "453",
+    "name": "Haruka 17",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_17.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "454",
+    "name": "Haruka 18",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_18.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "455",
+    "name": "Haruka 19",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_19.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "456",
+    "name": "Haruka 20",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_20.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "457",
+    "name": "Haruka 21",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_21.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "458",
+    "name": "Haruka 22",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_22.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "459",
+    "name": "Haruka 23",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_23.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "460",
+    "name": "Haruka 24",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_24.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "461",
+    "name": "Haruka 25",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_25.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "462",
+    "name": "Haruka 26",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_26.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "463",
+    "name": "Haruka 27",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_27.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "464",
+    "name": "Haruka 28",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_28.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "465",
+    "name": "Haruka 29",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_29.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "466",
+    "name": "Haruka 30",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_30.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "467",
+    "name": "Haruka 31",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_31.png",
+    "color": "#6495F0",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "468",
+    "name": "Haruka 32",
+    "character": "Haruka",
+    "img": "Haruka/Haruka_32.png",
     "color": "#6495F0",
     "defaultText": {
       "text": "something",
@@ -1302,6 +2618,216 @@
     }
   },
   {
+    "id": "469",
+    "name": "Honami 19",
+    "character": "Honami",
+    "img": "Honami/Honami_19.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "470",
+    "name": "Honami 20",
+    "character": "Honami",
+    "img": "Honami/Honami_20.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "471",
+    "name": "Honami 21",
+    "character": "Honami",
+    "img": "Honami/Honami_21.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "472",
+    "name": "Honami 22",
+    "character": "Honami",
+    "img": "Honami/Honami_22.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "473",
+    "name": "Honami 23",
+    "character": "Honami",
+    "img": "Honami/Honami_23.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "474",
+    "name": "Honami 24",
+    "character": "Honami",
+    "img": "Honami/Honami_24.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "475",
+    "name": "Honami 25",
+    "character": "Honami",
+    "img": "Honami/Honami_25.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "476",
+    "name": "Honami 26",
+    "character": "Honami",
+    "img": "Honami/Honami_26.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "477",
+    "name": "Honami 27",
+    "character": "Honami",
+    "img": "Honami/Honami_27.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "478",
+    "name": "Honami 28",
+    "character": "Honami",
+    "img": "Honami/Honami_28.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "479",
+    "name": "Honami 29",
+    "character": "Honami",
+    "img": "Honami/Honami_29.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "480",
+    "name": "Honami 30",
+    "character": "Honami",
+    "img": "Honami/Honami_30.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "481",
+    "name": "Honami 31",
+    "character": "Honami",
+    "img": "Honami/Honami_31.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "482",
+    "name": "Honami 32",
+    "character": "Honami",
+    "img": "Honami/Honami_32.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "483",
+    "name": "Honami 33",
+    "character": "Honami",
+    "img": "Honami/Honami_33.png",
+    "color": "#F86666",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "109",
     "name": "Ichika 01",
     "character": "Ichika",
@@ -1512,6 +3038,244 @@
     }
   },
   {
+    "id": "484",
+    "name": "Ichika 19",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_19.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "485",
+    "name": "Ichika 20",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_20.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "486",
+    "name": "Ichika 21",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_21.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "487",
+    "name": "Ichika 22",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_22.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "488",
+    "name": "Ichika 23",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_23.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "489",
+    "name": "Ichika 24",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_24.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "490",
+    "name": "Ichika 25",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_25.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "491",
+    "name": "Ichika 26",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_26.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "492",
+    "name": "Ichika 27",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_27.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "493",
+    "name": "Ichika 28",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_28.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "494",
+    "name": "Ichika 29",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_29.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "495",
+    "name": "Ichika 30",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_30.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "496",
+    "name": "Ichika 31",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_31.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "497",
+    "name": "Ichika 32",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_32.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "498",
+    "name": "Ichika 33",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_33.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "499",
+    "name": "Ichika 34",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_34.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "500",
+    "name": "Ichika 35",
+    "character": "Ichika",
+    "img": "Ichika/Ichika_35.png",
+    "color": "#33AAEE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "124",
     "name": "KAITO 01",
     "character": "KAITO",
@@ -1684,6 +3448,258 @@
     "name": "KAITO 16",
     "character": "KAITO",
     "img": "KAITO/KAITO_16.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "501",
+    "name": "KAITO 17",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_17.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "502",
+    "name": "KAITO 18",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_18.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "503",
+    "name": "KAITO 19",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_19.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "504",
+    "name": "KAITO 20",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_20.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "505",
+    "name": "KAITO 21",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_21.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "506",
+    "name": "KAITO 22",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_22.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "507",
+    "name": "KAITO 23",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_23.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "508",
+    "name": "KAITO 24",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_24.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "509",
+    "name": "KAITO 25",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_25.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "510",
+    "name": "KAITO 26",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_26.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "511",
+    "name": "KAITO 27",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_27.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "512",
+    "name": "KAITO 28",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_28.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "513",
+    "name": "KAITO 29",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_29.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "514",
+    "name": "KAITO 30",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_30.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "515",
+    "name": "KAITO 31",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_31.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "516",
+    "name": "KAITO 32",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_32.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "517",
+    "name": "KAITO 33",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_33.png",
+    "color": "#3366CC",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "518",
+    "name": "KAITO 34",
+    "character": "KAITO",
+    "img": "KAITO/KAITO_34.png",
     "color": "#3366CC",
     "defaultText": {
       "text": "something",
@@ -1890,6 +3906,272 @@
     }
   },
   {
+    "id": "519",
+    "name": "Kanade 18",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_18.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "520",
+    "name": "Kanade 19",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_19.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "521",
+    "name": "Kanade 20",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_20.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "522",
+    "name": "Kanade 21",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_21.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "523",
+    "name": "Kanade 22",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_22.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "524",
+    "name": "Kanade 23",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_23.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "525",
+    "name": "Kanade 24",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_24.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "526",
+    "name": "Kanade 25",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_25.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "527",
+    "name": "Kanade 26",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_26.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "528",
+    "name": "Kanade 27",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_27.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "529",
+    "name": "Kanade 28",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_28.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "530",
+    "name": "Kanade 29",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_29.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "531",
+    "name": "Kanade 30",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_30.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "532",
+    "name": "Kanade 31",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_31.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "533",
+    "name": "Kanade 32",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_32.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "534",
+    "name": "Kanade 33",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_33.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "535",
+    "name": "Kanade 34",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_34.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "536",
+    "name": "Kanade 35",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_35.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "537",
+    "name": "Kanade 36",
+    "character": "Kanade",
+    "img": "Kanade/Kanade_36.png",
+    "color": "#BB6688",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "151",
     "name": "Kohane 01",
     "character": "Kohane",
@@ -2076,6 +4358,216 @@
     "name": "Kohane 17",
     "character": "Kohane",
     "img": "Kohane/Kohane_17.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "538",
+    "name": "Kohane 18",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_18.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "539",
+    "name": "Kohane 19",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_19.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "540",
+    "name": "Kohane 20",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_20.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "541",
+    "name": "Kohane 21",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_21.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "542",
+    "name": "Kohane 22",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_22.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "543",
+    "name": "Kohane 23",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_23.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "544",
+    "name": "Kohane 24",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_24.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "545",
+    "name": "Kohane 25",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_25.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "546",
+    "name": "Kohane 26",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_26.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "547",
+    "name": "Kohane 27",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_27.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "548",
+    "name": "Kohane 28",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_28.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "549",
+    "name": "Kohane 29",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_29.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "550",
+    "name": "Kohane 30",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_30.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "551",
+    "name": "Kohane 31",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_31.png",
+    "color": "#FF6699",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "552",
+    "name": "Kohane 32",
+    "character": "Kohane",
+    "img": "Kohane/Kohane_32.png",
     "color": "#FF6699",
     "defaultText": {
       "text": "something",
@@ -2282,6 +4774,244 @@
     }
   },
   {
+    "id": "553",
+    "name": "Len 18",
+    "character": "Len",
+    "img": "Len/Len_18.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "554",
+    "name": "Len 19",
+    "character": "Len",
+    "img": "Len/Len_19.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "555",
+    "name": "Len 20",
+    "character": "Len",
+    "img": "Len/Len_20.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "556",
+    "name": "Len 21",
+    "character": "Len",
+    "img": "Len/Len_21.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "557",
+    "name": "Len 22",
+    "character": "Len",
+    "img": "Len/Len_22.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "558",
+    "name": "Len 23",
+    "character": "Len",
+    "img": "Len/Len_23.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "559",
+    "name": "Len 24",
+    "character": "Len",
+    "img": "Len/Len_24.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "560",
+    "name": "Len 25",
+    "character": "Len",
+    "img": "Len/Len_25.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "561",
+    "name": "Len 26",
+    "character": "Len",
+    "img": "Len/Len_26.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "562",
+    "name": "Len 27",
+    "character": "Len",
+    "img": "Len/Len_27.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "563",
+    "name": "Len 28",
+    "character": "Len",
+    "img": "Len/Len_28.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "564",
+    "name": "Len 29",
+    "character": "Len",
+    "img": "Len/Len_29.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "565",
+    "name": "Len 30",
+    "character": "Len",
+    "img": "Len/Len_30.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "566",
+    "name": "Len 31",
+    "character": "Len",
+    "img": "Len/Len_31.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "567",
+    "name": "Len 32",
+    "character": "Len",
+    "img": "Len/Len_32.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "568",
+    "name": "Len 33",
+    "character": "Len",
+    "img": "Len/Len_33.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "569",
+    "name": "Len 34",
+    "character": "Len",
+    "img": "Len/Len_34.png",
+    "color": "#D3BD00",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "179",
     "name": "Luka 01",
     "character": "Luka",
@@ -2454,6 +5184,174 @@
     "name": "Luka 16",
     "character": "Luka",
     "img": "Luka/Luka_16.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "570",
+    "name": "Luka 17",
+    "character": "Luka",
+    "img": "Luka/Luka_17.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "571",
+    "name": "Luka 18",
+    "character": "Luka",
+    "img": "Luka/Luka_18.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "572",
+    "name": "Luka 19",
+    "character": "Luka",
+    "img": "Luka/Luka_19.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "573",
+    "name": "Luka 20",
+    "character": "Luka",
+    "img": "Luka/Luka_20.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "574",
+    "name": "Luka 21",
+    "character": "Luka",
+    "img": "Luka/Luka_21.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "575",
+    "name": "Luka 22",
+    "character": "Luka",
+    "img": "Luka/Luka_22.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "576",
+    "name": "Luka 23",
+    "character": "Luka",
+    "img": "Luka/Luka_23.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "577",
+    "name": "Luka 24",
+    "character": "Luka",
+    "img": "Luka/Luka_24.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "578",
+    "name": "Luka 25",
+    "character": "Luka",
+    "img": "Luka/Luka_25.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "579",
+    "name": "Luka 26",
+    "character": "Luka",
+    "img": "Luka/Luka_26.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "580",
+    "name": "Luka 27",
+    "character": "Luka",
+    "img": "Luka/Luka_27.png",
+    "color": "#F88CA7",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "581",
+    "name": "Luka 28",
+    "character": "Luka",
+    "img": "Luka/Luka_28.png",
     "color": "#F88CA7",
     "defaultText": {
       "text": "something",
@@ -2660,6 +5558,202 @@
     }
   },
   {
+    "id": "582",
+    "name": "Mafuyu 18",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_18.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "583",
+    "name": "Mafuyu 19",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_19.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "584",
+    "name": "Mafuyu 20",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_20.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "585",
+    "name": "Mafuyu 21",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_21.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "586",
+    "name": "Mafuyu 22",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_22.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "587",
+    "name": "Mafuyu 23",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_23.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "588",
+    "name": "Mafuyu 24",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_24.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "589",
+    "name": "Mafuyu 25",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_25.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "590",
+    "name": "Mafuyu 26",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_26.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "591",
+    "name": "Mafuyu 27",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_27.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "592",
+    "name": "Mafuyu 28",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_28.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "593",
+    "name": "Mafuyu 29",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_29.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "594",
+    "name": "Mafuyu 30",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_30.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "595",
+    "name": "Mafuyu 31",
+    "character": "Mafuyu",
+    "img": "Mafuyu/Mafuyu_31.png",
+    "color": "#7171AF",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "206",
     "name": "Meiko 01",
     "character": "Meiko",
@@ -2842,6 +5936,286 @@
     }
   },
   {
+    "id": "596",
+    "name": "Meiko 17",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_17.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "597",
+    "name": "Meiko 18",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_18.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "598",
+    "name": "Meiko 19",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_19.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "599",
+    "name": "Meiko 20",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_20.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "600",
+    "name": "Meiko 21",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_21.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "601",
+    "name": "Meiko 22",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_22.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "602",
+    "name": "Meiko 23",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_23.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "603",
+    "name": "Meiko 24",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_24.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "604",
+    "name": "Meiko 25",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_25.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "605",
+    "name": "Meiko 26",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_26.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "606",
+    "name": "Meiko 27",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_27.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "607",
+    "name": "Meiko 28",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_28.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "608",
+    "name": "Meiko 29",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_29.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "609",
+    "name": "Meiko 30",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_30.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "610",
+    "name": "Meiko 31",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_31.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "611",
+    "name": "Meiko 32",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_32.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "612",
+    "name": "Meiko 33",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_33.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "613",
+    "name": "Meiko 34",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_34.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "614",
+    "name": "Meiko 35",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_35.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "615",
+    "name": "Meiko 36",
+    "character": "Meiko",
+    "img": "Meiko/Meiko_36.png",
+    "color": "#E4485F",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "219",
     "name": "Miku 01",
     "character": "Miku",
@@ -3014,6 +6388,398 @@
     "name": "Miku 16",
     "character": "Miku",
     "img": "Miku/Miku_16.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "616",
+    "name": "Miku 17",
+    "character": "Miku",
+    "img": "Miku/Miku_17.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "617",
+    "name": "Miku 18",
+    "character": "Miku",
+    "img": "Miku/Miku_18.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "618",
+    "name": "Miku 19",
+    "character": "Miku",
+    "img": "Miku/Miku_19.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "619",
+    "name": "Miku 20",
+    "character": "Miku",
+    "img": "Miku/Miku_20.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "620",
+    "name": "Miku 21",
+    "character": "Miku",
+    "img": "Miku/Miku_21.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "621",
+    "name": "Miku 22",
+    "character": "Miku",
+    "img": "Miku/Miku_22.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "622",
+    "name": "Miku 23",
+    "character": "Miku",
+    "img": "Miku/Miku_23.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "623",
+    "name": "Miku 24",
+    "character": "Miku",
+    "img": "Miku/Miku_24.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "624",
+    "name": "Miku 25",
+    "character": "Miku",
+    "img": "Miku/Miku_25.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "625",
+    "name": "Miku 26",
+    "character": "Miku",
+    "img": "Miku/Miku_26.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "626",
+    "name": "Miku 27",
+    "character": "Miku",
+    "img": "Miku/Miku_27.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "627",
+    "name": "Miku 28",
+    "character": "Miku",
+    "img": "Miku/Miku_28.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "628",
+    "name": "Miku 29",
+    "character": "Miku",
+    "img": "Miku/Miku_29.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "629",
+    "name": "Miku 30",
+    "character": "Miku",
+    "img": "Miku/Miku_30.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "630",
+    "name": "Miku 31",
+    "character": "Miku",
+    "img": "Miku/Miku_31.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "631",
+    "name": "Miku 32",
+    "character": "Miku",
+    "img": "Miku/Miku_32.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "632",
+    "name": "Miku 33",
+    "character": "Miku",
+    "img": "Miku/Miku_33.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "633",
+    "name": "Miku 34",
+    "character": "Miku",
+    "img": "Miku/Miku_34.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "634",
+    "name": "Miku 35",
+    "character": "Miku",
+    "img": "Miku/Miku_35.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "635",
+    "name": "Miku 36",
+    "character": "Miku",
+    "img": "Miku/Miku_36.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "636",
+    "name": "Miku 37",
+    "character": "Miku",
+    "img": "Miku/Miku_37.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "637",
+    "name": "Miku 38",
+    "character": "Miku",
+    "img": "Miku/Miku_38.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "638",
+    "name": "Miku 39",
+    "character": "Miku",
+    "img": "Miku/Miku_39.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "639",
+    "name": "Miku 40",
+    "character": "Miku",
+    "img": "Miku/Miku_40.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "640",
+    "name": "Miku 41",
+    "character": "Miku",
+    "img": "Miku/Miku_41.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "641",
+    "name": "Miku 42",
+    "character": "Miku",
+    "img": "Miku/Miku_42.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "642",
+    "name": "Miku 43",
+    "character": "Miku",
+    "img": "Miku/Miku_43.png",
+    "color": "#33CCBB",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "643",
+    "name": "Miku 44",
+    "character": "Miku",
+    "img": "Miku/Miku_44.png",
     "color": "#33CCBB",
     "defaultText": {
       "text": "something",
@@ -3220,6 +6986,258 @@
     }
   },
   {
+    "id": "644",
+    "name": "Minori 18",
+    "character": "Minori",
+    "img": "Minori/Minori_18.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "645",
+    "name": "Minori 19",
+    "character": "Minori",
+    "img": "Minori/Minori_19.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "646",
+    "name": "Minori 20",
+    "character": "Minori",
+    "img": "Minori/Minori_20.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "647",
+    "name": "Minori 21",
+    "character": "Minori",
+    "img": "Minori/Minori_21.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "648",
+    "name": "Minori 22",
+    "character": "Minori",
+    "img": "Minori/Minori_22.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "649",
+    "name": "Minori 23",
+    "character": "Minori",
+    "img": "Minori/Minori_23.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "650",
+    "name": "Minori 24",
+    "character": "Minori",
+    "img": "Minori/Minori_24.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "651",
+    "name": "Minori 25",
+    "character": "Minori",
+    "img": "Minori/Minori_25.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "652",
+    "name": "Minori 26",
+    "character": "Minori",
+    "img": "Minori/Minori_26.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "653",
+    "name": "Minori 27",
+    "character": "Minori",
+    "img": "Minori/Minori_27.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "654",
+    "name": "Minori 28",
+    "character": "Minori",
+    "img": "Minori/Minori_28.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "655",
+    "name": "Minori 29",
+    "character": "Minori",
+    "img": "Minori/Minori_29.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "656",
+    "name": "Minori 30",
+    "character": "Minori",
+    "img": "Minori/Minori_30.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "657",
+    "name": "Minori 31",
+    "character": "Minori",
+    "img": "Minori/Minori_31.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "658",
+    "name": "Minori 32",
+    "character": "Minori",
+    "img": "Minori/Minori_32.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "659",
+    "name": "Minori 33",
+    "character": "Minori",
+    "img": "Minori/Minori_33.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "660",
+    "name": "Minori 34",
+    "character": "Minori",
+    "img": "Minori/Minori_34.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "661",
+    "name": "Minori 35",
+    "character": "Minori",
+    "img": "Minori/Minori_35.png",
+    "color": "#F39E7D",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "246",
     "name": "Mizuki 01",
     "character": "Mizuki",
@@ -3416,6 +7434,216 @@
     }
   },
   {
+    "id": "662",
+    "name": "Mizuki 18",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_18.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "663",
+    "name": "Mizuki 19",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_19.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "664",
+    "name": "Mizuki 20",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_20.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "665",
+    "name": "Mizuki 21",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_21.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "666",
+    "name": "Mizuki 22",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_22.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "667",
+    "name": "Mizuki 23",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_23.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "668",
+    "name": "Mizuki 24",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_24.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "669",
+    "name": "Mizuki 25",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_25.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "670",
+    "name": "Mizuki 26",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_26.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "671",
+    "name": "Mizuki 27",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_27.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "672",
+    "name": "Mizuki 28",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_28.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "673",
+    "name": "Mizuki 29",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_29.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "674",
+    "name": "Mizuki 30",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_30.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "675",
+    "name": "Mizuki 31",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_31.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "676",
+    "name": "Mizuki 32",
+    "character": "Mizuki",
+    "img": "Mizuki/Mizuki_32.png",
+    "color": "#CA8DB6",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "260",
     "name": "Nene 01",
     "character": "Nene",
@@ -3598,6 +7826,202 @@
     }
   },
   {
+    "id": "677",
+    "name": "Nene 17",
+    "character": "Nene",
+    "img": "Nene/Nene_17.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "678",
+    "name": "Nene 18",
+    "character": "Nene",
+    "img": "Nene/Nene_18.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "679",
+    "name": "Nene 19",
+    "character": "Nene",
+    "img": "Nene/Nene_19.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "680",
+    "name": "Nene 20",
+    "character": "Nene",
+    "img": "Nene/Nene_20.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "681",
+    "name": "Nene 21",
+    "character": "Nene",
+    "img": "Nene/Nene_21.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "682",
+    "name": "Nene 22",
+    "character": "Nene",
+    "img": "Nene/Nene_22.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "683",
+    "name": "Nene 23",
+    "character": "Nene",
+    "img": "Nene/Nene_23.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "684",
+    "name": "Nene 24",
+    "character": "Nene",
+    "img": "Nene/Nene_24.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "685",
+    "name": "Nene 25",
+    "character": "Nene",
+    "img": "Nene/Nene_25.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "686",
+    "name": "Nene 26",
+    "character": "Nene",
+    "img": "Nene/Nene_26.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "687",
+    "name": "Nene 27",
+    "character": "Nene",
+    "img": "Nene/Nene_27.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "688",
+    "name": "Nene 28",
+    "character": "Nene",
+    "img": "Nene/Nene_28.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "689",
+    "name": "Nene 29",
+    "character": "Nene",
+    "img": "Nene/Nene_29.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "690",
+    "name": "Nene 30",
+    "character": "Nene",
+    "img": "Nene/Nene_30.png",
+    "color": "#19CD94",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "273",
     "name": "Rin 01",
     "character": "Rin",
@@ -3770,6 +8194,286 @@
     "name": "Rin 16",
     "character": "Rin",
     "img": "Rin/Rin_16.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "691",
+    "name": "Rin 17",
+    "character": "Rin",
+    "img": "Rin/Rin_17.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "692",
+    "name": "Rin 18",
+    "character": "Rin",
+    "img": "Rin/Rin_18.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "693",
+    "name": "Rin 19",
+    "character": "Rin",
+    "img": "Rin/Rin_19.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "694",
+    "name": "Rin 20",
+    "character": "Rin",
+    "img": "Rin/Rin_20.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "695",
+    "name": "Rin 21",
+    "character": "Rin",
+    "img": "Rin/Rin_21.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "696",
+    "name": "Rin 22",
+    "character": "Rin",
+    "img": "Rin/Rin_22.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "697",
+    "name": "Rin 23",
+    "character": "Rin",
+    "img": "Rin/Rin_23.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "698",
+    "name": "Rin 24",
+    "character": "Rin",
+    "img": "Rin/Rin_24.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "699",
+    "name": "Rin 25",
+    "character": "Rin",
+    "img": "Rin/Rin_25.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "700",
+    "name": "Rin 26",
+    "character": "Rin",
+    "img": "Rin/Rin_26.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "701",
+    "name": "Rin 27",
+    "character": "Rin",
+    "img": "Rin/Rin_27.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "702",
+    "name": "Rin 28",
+    "character": "Rin",
+    "img": "Rin/Rin_28.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "703",
+    "name": "Rin 29",
+    "character": "Rin",
+    "img": "Rin/Rin_29.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "704",
+    "name": "Rin 30",
+    "character": "Rin",
+    "img": "Rin/Rin_30.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "705",
+    "name": "Rin 31",
+    "character": "Rin",
+    "img": "Rin/Rin_31.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "706",
+    "name": "Rin 32",
+    "character": "Rin",
+    "img": "Rin/Rin_32.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "707",
+    "name": "Rin 33",
+    "character": "Rin",
+    "img": "Rin/Rin_33.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "708",
+    "name": "Rin 34",
+    "character": "Rin",
+    "img": "Rin/Rin_34.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "709",
+    "name": "Rin 35",
+    "character": "Rin",
+    "img": "Rin/Rin_35.png",
+    "color": "#E8A505",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "710",
+    "name": "Rin 36",
+    "character": "Rin",
+    "img": "Rin/Rin_36.png",
     "color": "#E8A505",
     "defaultText": {
       "text": "something",
@@ -4004,6 +8708,188 @@
     }
   },
   {
+    "id": "711",
+    "name": "Rui 20",
+    "character": "Rui",
+    "img": "Rui/Rui_20.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "712",
+    "name": "Rui 21",
+    "character": "Rui",
+    "img": "Rui/Rui_21.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "713",
+    "name": "Rui 22",
+    "character": "Rui",
+    "img": "Rui/Rui_22.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "714",
+    "name": "Rui 23",
+    "character": "Rui",
+    "img": "Rui/Rui_23.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "715",
+    "name": "Rui 24",
+    "character": "Rui",
+    "img": "Rui/Rui_24.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "716",
+    "name": "Rui 25",
+    "character": "Rui",
+    "img": "Rui/Rui_25.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "717",
+    "name": "Rui 26",
+    "character": "Rui",
+    "img": "Rui/Rui_26.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "718",
+    "name": "Rui 27",
+    "character": "Rui",
+    "img": "Rui/Rui_27.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "719",
+    "name": "Rui 28",
+    "character": "Rui",
+    "img": "Rui/Rui_28.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "720",
+    "name": "Rui 29",
+    "character": "Rui",
+    "img": "Rui/Rui_29.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "721",
+    "name": "Rui 30",
+    "character": "Rui",
+    "img": "Rui/Rui_30.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "722",
+    "name": "Rui 31",
+    "character": "Rui",
+    "img": "Rui/Rui_31.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "723",
+    "name": "Rui 32",
+    "character": "Rui",
+    "img": "Rui/Rui_32.png",
+    "color": "#BB88EE",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "302",
     "name": "Saki 01",
     "character": "Saki",
@@ -4204,6 +9090,216 @@
     "name": "Saki 18",
     "character": "Saki",
     "img": "Saki/Saki_18.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "724",
+    "name": "Saki 19",
+    "character": "Saki",
+    "img": "Saki/Saki_19.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "725",
+    "name": "Saki 20",
+    "character": "Saki",
+    "img": "Saki/Saki_20.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "726",
+    "name": "Saki 21",
+    "character": "Saki",
+    "img": "Saki/Saki_21.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "727",
+    "name": "Saki 22",
+    "character": "Saki",
+    "img": "Saki/Saki_22.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "728",
+    "name": "Saki 23",
+    "character": "Saki",
+    "img": "Saki/Saki_23.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "729",
+    "name": "Saki 24",
+    "character": "Saki",
+    "img": "Saki/Saki_24.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "730",
+    "name": "Saki 25",
+    "character": "Saki",
+    "img": "Saki/Saki_25.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "731",
+    "name": "Saki 26",
+    "character": "Saki",
+    "img": "Saki/Saki_26.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "732",
+    "name": "Saki 27",
+    "character": "Saki",
+    "img": "Saki/Saki_27.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "733",
+    "name": "Saki 28",
+    "character": "Saki",
+    "img": "Saki/Saki_28.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "734",
+    "name": "Saki 29",
+    "character": "Saki",
+    "img": "Saki/Saki_29.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "735",
+    "name": "Saki 30",
+    "character": "Saki",
+    "img": "Saki/Saki_30.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "736",
+    "name": "Saki 31",
+    "character": "Saki",
+    "img": "Saki/Saki_31.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "737",
+    "name": "Saki 32",
+    "character": "Saki",
+    "img": "Saki/Saki_32.png",
+    "color": "#F5B303",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "738",
+    "name": "Saki 33",
+    "character": "Saki",
+    "img": "Saki/Saki_33.png",
     "color": "#F5B303",
     "defaultText": {
       "text": "something",
@@ -4424,6 +9520,230 @@
     }
   },
   {
+    "id": "739",
+    "name": "Shiho 19",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_19.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "740",
+    "name": "Shiho 20",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_20.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "741",
+    "name": "Shiho 21",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_21.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "742",
+    "name": "Shiho 22",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_22.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "743",
+    "name": "Shiho 23",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_23.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "744",
+    "name": "Shiho 24",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_24.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "745",
+    "name": "Shiho 25",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_25.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "746",
+    "name": "Shiho 26",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_26.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "747",
+    "name": "Shiho 27",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_27.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "748",
+    "name": "Shiho 28",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_28.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "749",
+    "name": "Shiho 29",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_29.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "750",
+    "name": "Shiho 30",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_30.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "751",
+    "name": "Shiho 31",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_31.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "752",
+    "name": "Shiho 32",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_32.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "753",
+    "name": "Shiho 33",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_33.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "754",
+    "name": "Shiho 34",
+    "character": "Shiho",
+    "img": "Shiho/Shiho_34.png",
+    "color": "#A0C10B",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "332",
     "name": "Shizuku 01",
     "character": "Shizuku",
@@ -4596,6 +9916,216 @@
     "name": "Shizuku 16",
     "character": "Shizuku",
     "img": "Shizuku/Shizuku_16.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "755",
+    "name": "Shizuku 17",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_17.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "756",
+    "name": "Shizuku 18",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_18.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "757",
+    "name": "Shizuku 19",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_19.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "758",
+    "name": "Shizuku 20",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_20.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "759",
+    "name": "Shizuku 21",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_21.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "760",
+    "name": "Shizuku 22",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_22.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "761",
+    "name": "Shizuku 23",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_23.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "762",
+    "name": "Shizuku 24",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_24.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "763",
+    "name": "Shizuku 25",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_25.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "764",
+    "name": "Shizuku 26",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_26.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "765",
+    "name": "Shizuku 27",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_27.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "766",
+    "name": "Shizuku 28",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_28.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "767",
+    "name": "Shizuku 29",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_29.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "768",
+    "name": "Shizuku 30",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_30.png",
+    "color": "#5CD0B9",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "769",
+    "name": "Shizuku 31",
+    "character": "Shizuku",
+    "img": "Shizuku/Shizuku_31.png",
     "color": "#5CD0B9",
     "defaultText": {
       "text": "something",
@@ -4816,6 +10346,230 @@
     }
   },
   {
+    "id": "770",
+    "name": "Touya 19",
+    "character": "Touya",
+    "img": "Touya/Touya_19.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "771",
+    "name": "Touya 20",
+    "character": "Touya",
+    "img": "Touya/Touya_20.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "772",
+    "name": "Touya 21",
+    "character": "Touya",
+    "img": "Touya/Touya_21.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "773",
+    "name": "Touya 22",
+    "character": "Touya",
+    "img": "Touya/Touya_22.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "774",
+    "name": "Touya 23",
+    "character": "Touya",
+    "img": "Touya/Touya_23.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "775",
+    "name": "Touya 24",
+    "character": "Touya",
+    "img": "Touya/Touya_24.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "776",
+    "name": "Touya 25",
+    "character": "Touya",
+    "img": "Touya/Touya_25.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "777",
+    "name": "Touya 26",
+    "character": "Touya",
+    "img": "Touya/Touya_26.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "778",
+    "name": "Touya 27",
+    "character": "Touya",
+    "img": "Touya/Touya_27.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "779",
+    "name": "Touya 28",
+    "character": "Touya",
+    "img": "Touya/Touya_28.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "780",
+    "name": "Touya 29",
+    "character": "Touya",
+    "img": "Touya/Touya_29.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "781",
+    "name": "Touya 30",
+    "character": "Touya",
+    "img": "Touya/Touya_30.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "782",
+    "name": "Touya 31",
+    "character": "Touya",
+    "img": "Touya/Touya_31.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "783",
+    "name": "Touya 32",
+    "character": "Touya",
+    "img": "Touya/Touya_32.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "784",
+    "name": "Touya 33",
+    "character": "Touya",
+    "img": "Touya/Touya_33.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "785",
+    "name": "Touya 34",
+    "character": "Touya",
+    "img": "Touya/Touya_34.png",
+    "color": "#0077DD",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
     "id": "360",
     "name": "Tsukasa 01",
     "character": "Tsukasa",
@@ -5016,6 +10770,230 @@
     "name": "Tsukasa 18",
     "character": "Tsukasa",
     "img": "Tsukasa/Tsukasa_18.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "786",
+    "name": "Tsukasa 19",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_19.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "787",
+    "name": "Tsukasa 20",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_20.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "788",
+    "name": "Tsukasa 21",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_21.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "789",
+    "name": "Tsukasa 22",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_22.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "790",
+    "name": "Tsukasa 23",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_23.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "791",
+    "name": "Tsukasa 24",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_24.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "792",
+    "name": "Tsukasa 25",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_25.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "793",
+    "name": "Tsukasa 26",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_26.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "794",
+    "name": "Tsukasa 27",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_27.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "795",
+    "name": "Tsukasa 28",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_28.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "796",
+    "name": "Tsukasa 29",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_29.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "797",
+    "name": "Tsukasa 30",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_30.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "798",
+    "name": "Tsukasa 31",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_31.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "799",
+    "name": "Tsukasa 32",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_32.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "800",
+    "name": "Tsukasa 33",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_33.png",
+    "color": "#F09A04",
+    "defaultText": {
+      "text": "something",
+      "x": 148,
+      "y": 58,
+      "r": -2,
+      "s": 47
+    }
+  },
+  {
+    "id": "801",
+    "name": "Tsukasa 34",
+    "character": "Tsukasa",
+    "img": "Tsukasa/Tsukasa_34.png",
     "color": "#F09A04",
     "defaultText": {
       "text": "something",

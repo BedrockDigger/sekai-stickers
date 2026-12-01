@@ -22,7 +22,7 @@ export function defaultRotationDegrees(rawR: number): number {
 }
 
 export function defaultLineSpacing(fontSize: number): number {
-  return Math.max(18, Math.min(100, Math.round(fontSize * 1.15)));
+  return Math.max(18, Math.min(140, Math.round(fontSize * 1.15)));
 }
 
 function drawCurvedLine(
@@ -127,7 +127,7 @@ export function renderSticker(
     ctx.translate(opts.x, opts.y);
     ctx.rotate((opts.rotationDeg * Math.PI) / 180);
 
-    const lines = opts.text.split("\n");
+    const lines = opts.text.split(/\r?\n/);
     if (opts.curved && opts.curveStrength !== 0) {
       for (let i = 0; i < lines.length; i++) {
         drawCurvedLine(

@@ -27,6 +27,12 @@ const CONTRIBUTORS = [
       "https://styles.redditmedia.com/t5_mygft/styles/profileIcon_n1kman41j5891.jpg",
   },
   {
+    name: "Troverld / auto-sekai-retriever",
+    role: "Expanded Project Sekai blank stamps",
+    url: "https://github.com/Troverld/auto-sekai-retriever",
+    avatar: "https://avatars.githubusercontent.com/Troverld",
+  },
+  {
     name: "Contributors",
     role: "Community code contributions",
     url: "https://github.com/TheOriginalAyaka/sekai-stickers/graphs/contributors",

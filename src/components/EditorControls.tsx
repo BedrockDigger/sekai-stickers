@@ -1,4 +1,5 @@
-import { Eraser, Palette, RotateCcw, Sparkles, Type } from "lucide-react";
+import { useRef } from "react";
+import { CornerDownLeft, Eraser, Palette, RotateCcw, Sparkles, Type } from "lucide-react";
 import { CANVAS_HEIGHT, CANVAS_WIDTH } from "../lib/canvasRenderer";
 
 interface EditorControlsProps {
@@ -9,7 +10,9 @@ interface EditorControlsProps {
   fontSize: number;
   onFontSizeChange: (size: number) => void;
   lineSpacing: number;
+  autoLineSpacing: boolean;
   onLineSpacingChange: (spacing: number) => void;
+  onResetLineSpacingAuto: () => void;
   textColor: string;
   officialColor: string;
   onTextColorChange: (color: string) => void;
@@ -131,7 +134,9 @@ export function EditorControls({
   fontSize,
   onFontSizeChange,
   lineSpacing,
+  autoLineSpacing,
   onLineSpacingChange,
+  onResetLineSpacingAuto,
   textColor,
   officialColor,
   onTextColorChange,
@@ -146,8 +151,32 @@ export function EditorControls({
   onCurveStrengthChange,
   onResetDefaults,
 }: EditorControlsProps) {
+  const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   const isCustomColor = textColor.toLowerCase() !== officialColor.toLowerCase();
-  const isMultiline = text.includes("\n");
+  const lineCount = text.split(/\r?\n/).length;
+  const isMultiline = lineCount > 1;
+
+  const handleInsertNewLine = () => {
+    const el = textareaRef.current;
+    if (!el || document.activeElement !== el) {
+      const next = `${text}\n`;
+      onTextChange(next);
+      window.requestAnimationFrame(() => {
+        el?.focus();
+        el?.setSelectionRange(next.length, next.length);
+      });
+      return;
+    }
+
+    const start = el.selectionStart ?? text.length;
+    const end = el.selectionEnd ?? start;
+    const next = `${text.slice(0, start)}\n${text.slice(end)}`;
+    onTextChange(next);
+    window.requestAnimationFrame(() => {
+      el.focus();
+      el.setSelectionRange(start + 1, start + 1);
+    });
+  };
 
   return (
     <section aria-label="Sticker customization controls">
@@ -161,26 +190,49 @@ export function EditorControls({
             >
               <Type className="w-4 h-4" style={{ color: "var(--accent-text)" }} />
               <span>Sticker Text</span>
+              {isMultiline && (
+                <span
+                  className="text-[11px] font-semibold px-2 py-0.5 rounded-full tabular-nums"
+                  style={{
+                    backgroundColor: "rgba(var(--accent-rgb), 0.16)",
+                    color: "var(--accent-text)",
+                  }}
+                >
+                  {lineCount} lines
+                </span>
+              )}
             </label>
-            {text.length > 0 && (
+            <div className="flex items-center gap-1">
               <button
                 type="button"
-                onClick={() => onTextChange("")}
+                onClick={handleInsertNewLine}
                 className="text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-1 rounded-lg hover:bg-[var(--surface-muted)] cursor-pointer transition-colors"
+                title="Insert a new line"
               >
-                <Eraser className="w-3.5 h-3.5" />
-                Clear
+                <CornerDownLeft className="w-3.5 h-3.5" />
+                New line
               </button>
-            )}
+              {text.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => onTextChange("")}
+                  className="text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-1 rounded-lg hover:bg-[var(--surface-muted)] cursor-pointer transition-colors"
+                >
+                  <Eraser className="w-3.5 h-3.5" />
+                  Clear
+                </button>
+              )}
+            </div>
           </div>
 
           <textarea
+            ref={textareaRef}
             id="main-text-input"
             name="text"
             rows={2}
             value={text}
             onChange={(e) => onTextChange(e.target.value)}
-            placeholder="Type your sticker caption (Enter for new line)..."
+            placeholder="Type your sticker caption (press Enter for a new line)..."
             className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--surface-muted)] border border-[var(--glass-border)] focus:outline-none focus:ring-2 transition-shadow resize-y min-h-[68px]"
             style={{
               // @ts-expect-error CSS custom property for Tailwind ring color
@@ -221,9 +273,14 @@ export function EditorControls({
               label={isMultiline ? "Line spacing" : "Line spacing (multiline)"}
               value={lineSpacing}
               min={18}
-              max={100}
+              max={140}
               displayValue={`${lineSpacing}px`}
               onChange={onLineSpacingChange}
+              quickAction={
+                !autoLineSpacing
+                  ? { label: "Auto", onClick: onResetLineSpacingAuto }
+                  : undefined
+              }
             />
           </div>
 

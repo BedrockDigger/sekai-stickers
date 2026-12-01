@@ -3,7 +3,8 @@ import type { CharacterMeta, CharacterSticker, UnitId, UnitInfo } from "../types
 
 export const STICKERS: CharacterSticker[] = rawCharacters as CharacterSticker[];
 
-export const DEFAULT_CHARACTER_INDEX = 49;
+const emuDefaultIndex = STICKERS.findIndex((s) => s.name === "Emu 13");
+export const DEFAULT_CHARACTER_INDEX = emuDefaultIndex >= 0 ? emuDefaultIndex : 0;
 
 export const UNITS: UnitInfo[] = [
   {

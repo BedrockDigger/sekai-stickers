@@ -33,6 +33,7 @@ export default function App() {
   const [lineSpacing, setLineSpacing] = useState<number>(() =>
     defaultLineSpacing(initialSticker.defaultText.s)
   );
+  const [autoLineSpacing, setAutoLineSpacing] = useState<boolean>(true);
   const [rotationDeg, setRotationDeg] = useState<number>(() =>
     defaultRotationDegrees(initialSticker.defaultText.r)
   );
@@ -107,6 +108,7 @@ export default function App() {
       setPosition({ x: next.defaultText.x, y: next.defaultText.y });
       setFontSize(next.defaultText.s);
       setLineSpacing(defaultLineSpacing(next.defaultText.s));
+      setAutoLineSpacing(true);
       setRotationDeg(defaultRotationDegrees(next.defaultText.r));
       setTextColor(next.color);
     },
@@ -139,6 +141,26 @@ export default function App() {
   const handlePositionChange = useCallback((x: number, y: number) => {
     setPosition({ x, y });
   }, []);
+
+  const handleFontSizeChange = useCallback(
+    (nextSize: number) => {
+      setFontSize(nextSize);
+      if (autoLineSpacing) {
+        setLineSpacing(defaultLineSpacing(nextSize));
+      }
+    },
+    [autoLineSpacing]
+  );
+
+  const handleLineSpacingChange = useCallback((nextSpacing: number) => {
+    setAutoLineSpacing(false);
+    setLineSpacing(nextSpacing);
+  }, []);
+
+  const handleResetLineSpacingAuto = useCallback(() => {
+    setAutoLineSpacing(true);
+    setLineSpacing(defaultLineSpacing(fontSize));
+  }, [fontSize]);
 
   const renderOptions = useMemo(
     () => ({
@@ -275,9 +297,11 @@ export default function App() {
               keepTextOnSwitch={keepTextOnSwitch}
               onKeepTextChange={setKeepTextOnSwitch}
               fontSize={fontSize}
-              onFontSizeChange={setFontSize}
+              onFontSizeChange={handleFontSizeChange}
               lineSpacing={lineSpacing}
-              onLineSpacingChange={setLineSpacing}
+              autoLineSpacing={autoLineSpacing}
+              onLineSpacingChange={handleLineSpacingChange}
+              onResetLineSpacingAuto={handleResetLineSpacingAuto}
               textColor={textColor}
               officialColor={activeSticker.color}
               onTextColorChange={setTextColor}
