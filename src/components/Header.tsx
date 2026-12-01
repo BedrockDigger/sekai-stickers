@@ -1,4 +1,5 @@
 import { Github, Info, Moon, Sun } from "lucide-react";
+import { STICKERS } from "../data/units";
 import type { CharacterSticker, ThemeMode } from "../types/sticker";
 
 interface HeaderProps {
@@ -16,10 +17,10 @@ export function Header({
 }: HeaderProps) {
   return (
     <header className="w-full max-w-6xl mx-auto px-3 sm:px-6 pt-3 sm:pt-5">
-      <div className="glass-panel rounded-2xl px-3.5 sm:px-5 h-14 sm:h-16 flex items-center justify-between gap-3">
+      <div className="glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-3 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div
-            className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
+            className="w-10 h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
             style={{
               backgroundColor: "rgba(var(--accent-rgb), 0.16)",
               borderColor: "rgba(var(--accent-rgb), 0.4)",
@@ -38,7 +39,7 @@ export function Header({
               <span style={{ color: "var(--accent-text)" }}>Stickers</span>
             </h1>
             <p className="hidden sm:block text-[11px] text-[var(--text-secondary)] leading-none mt-0.5">
-              Custom Stamp Studio · 359 Stickers
+              Custom Stamp Studio · {STICKERS.length} Stickers
             </p>
           </div>
         </div>
@@ -47,7 +48,7 @@ export function Header({
           <button
             type="button"
             onClick={onToggleTheme}
-            className="min-h-[40px] min-w-[40px] sm:min-h-[42px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
+            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
             aria-label={themeMode === "dark" ? "Switch to light mode" : "Switch to dark mode"}
             title={themeMode === "dark" ? "Light mode" : "Dark mode"}
           >
@@ -64,7 +65,7 @@ export function Header({
           <button
             type="button"
             onClick={onOpenCredits}
-            className="min-h-[40px] min-w-[40px] sm:min-h-[42px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
+            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
             aria-label="Credits and info"
             title="Credits & Info"
           >
@@ -76,7 +77,7 @@ export function Header({
             href="https://github.com/BedrockDigger/sekai-stickers"
             target="_blank"
             rel="noopener noreferrer"
-            className="min-h-[40px] min-w-[40px] sm:min-h-[42px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10"
+            className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10"
             aria-label="View source on GitHub"
             title="Star on GitHub"
           >

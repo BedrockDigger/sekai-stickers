@@ -9,7 +9,7 @@ import {
   RefreshCw,
   Shuffle,
 } from "lucide-react";
-import { formatCharacterName, getUnitForCharacter } from "../data/units";
+import { getUnitForCharacter } from "../data/units";
 import {
   CANVAS_HEIGHT,
   CANVAS_WIDTH,
@@ -125,7 +125,6 @@ export function StickerStage({
   );
 
   const unit = getUnitForCharacter(sticker.character);
-  const charDisplayName = formatCharacterName(sticker.character);
 
   return (
     <section aria-label="Sticker preview and export">
@@ -147,22 +146,16 @@ export function StickerStage({
               />
             </div>
             <div className="min-w-0">
-              <div className="flex items-center gap-1.5">
-                <span className="text-sm sm:text-base font-semibold truncate">
-                  {sticker.name}
-                </span>
+              <p className="text-sm sm:text-base font-semibold leading-tight truncate">
+                {sticker.name}
+              </p>
+              <p className="text-[11px] sm:text-xs text-[var(--text-secondary)] flex items-center gap-1.5 min-w-0 mt-0.5">
                 <span
-                  className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold shrink-0"
-                  style={{
-                    backgroundColor: "rgba(var(--accent-rgb), 0.16)",
-                    color: "var(--accent-text)",
-                  }}
-                >
-                  {unit.shortName}
-                </span>
-              </div>
-              <p className="text-[11px] sm:text-xs text-[var(--text-secondary)] truncate">
-                {charDisplayName} · {unit.name}
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: unit.color }}
+                  aria-hidden="true"
+                />
+                <span className="truncate">{unit.name}</span>
               </p>
             </div>
           </div>
