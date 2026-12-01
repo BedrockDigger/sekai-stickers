@@ -35,6 +35,7 @@ export interface CharacterMeta {
 
 export type ExportScale = 1 | 2;
 export type ThemeMode = "dark" | "light";
+export type ThemePreference = "auto" | "light" | "dark";
 
 export interface ToastMessage {
   id: number;

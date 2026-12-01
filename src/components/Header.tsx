@@ -1,10 +1,11 @@
-import { Github, Info, Moon, Sun } from "lucide-react";
+import { Github, Info, Monitor, Moon, Sun } from "lucide-react";
 import { STICKERS } from "../data/units";
-import type { CharacterSticker, ThemeMode } from "../types/sticker";
+import type { CharacterSticker, ThemeMode, ThemePreference } from "../types/sticker";
 
 interface HeaderProps {
   sticker: CharacterSticker;
   themeMode: ThemeMode;
+  themePreference: ThemePreference;
   onToggleTheme: () => void;
   onOpenCredits: () => void;
 }
@@ -12,9 +13,23 @@ interface HeaderProps {
 export function Header({
   sticker,
   themeMode,
+  themePreference,
   onToggleTheme,
   onOpenCredits,
 }: HeaderProps) {
+  const themeLabel =
+    themePreference === "auto"
+      ? "Auto"
+      : themePreference === "light"
+        ? "Light"
+        : "Dark";
+
+  const themeTitle =
+    themePreference === "auto"
+      ? `Theme: Auto (${themeMode === "dark" ? "Dark" : "Light"}) — switch to Light`
+      : themePreference === "light"
+        ? "Theme: Light — switch to Dark"
+        : "Theme: Dark — switch to Auto";
   return (
     <header className="w-full max-w-6xl mx-auto px-3 sm:px-6 pt-3 sm:pt-5">
       <div className="glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-3 flex items-center justify-between gap-3">
@@ -49,17 +64,17 @@ export function Header({
             type="button"
             onClick={onToggleTheme}
             className="h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium transition-colors border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 cursor-pointer"
-            aria-label={themeMode === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-            title={themeMode === "dark" ? "Light mode" : "Dark mode"}
+            aria-label={themeTitle}
+            title={themeTitle}
           >
-            {themeMode === "dark" ? (
-              <Sun className="w-4 h-4 text-amber-300" />
+            {themePreference === "auto" ? (
+              <Monitor className="w-4 h-4" style={{ color: "var(--accent-text)" }} />
+            ) : themePreference === "light" ? (
+              <Sun className="w-4 h-4 text-amber-500" />
             ) : (
-              <Moon className="w-4 h-4 text-indigo-600" />
+              <Moon className="w-4 h-4 text-indigo-300" />
             )}
-            <span className="hidden md:inline">
-              {themeMode === "dark" ? "Light" : "Dark"}
-            </span>
+            <span className="hidden md:inline">{themeLabel}</span>
           </button>
 
           <button

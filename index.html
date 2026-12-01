@@ -37,8 +37,16 @@
       (function () {
         try {
           var saved = localStorage.getItem("sekai-theme");
-          if (saved !== "light") {
-            document.documentElement.classList.add("dark");
+          var prefersDark =
+            typeof window.matchMedia === "function"
+              ? window.matchMedia("(prefers-color-scheme: dark)").matches
+              : true;
+          var isDark =
+            saved === "dark" || (saved !== "light" && prefersDark);
+          document.documentElement.classList.toggle("dark", isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute("content", isDark ? "#0d1017" : "#f5f7fc");
           }
         } catch (e) {
           document.documentElement.classList.add("dark");

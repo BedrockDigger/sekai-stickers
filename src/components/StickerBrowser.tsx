@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { Check, Search, X } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Check, ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 import {
   STICKERS,
   UNITS,
@@ -8,6 +8,115 @@ import {
   getUnitForCharacter,
 } from "../data/units";
 import type { UnitId } from "../types/sticker";
+
+interface HorizontalScrollRowProps {
+  children: ReactNode;
+  label: string;
+  resetKey?: string;
+}
+
+function HorizontalScrollRow({ children, label, resetKey }: HorizontalScrollRowProps) {
+  const scrollRef = useRef<HTMLDivElement | null>(null);
+  const [canScroll, setCanScroll] = useState<{ left: boolean; right: boolean }>({
+    left: false,
+    right: false,
+  });
+
+  const updateScrollButtons = useCallback(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const left = el.scrollLeft > 2;
+    const right = el.scrollLeft + el.clientWidth < el.scrollWidth - 2;
+    setCanScroll((prev) =>
+      prev.left === left && prev.right === right ? prev : { left, right }
+    );
+  }, []);
+
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+
+    if (resetKey !== undefined) {
+      el.scrollLeft = 0;
+    }
+
+    updateScrollButtons();
+    const rafId = window.requestAnimationFrame(updateScrollButtons);
+
+    const onScroll = () => updateScrollButtons();
+    const onWheel = (e: WheelEvent) => {
+      if (el.scrollWidth <= el.clientWidth) return;
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && e.deltaY !== 0) {
+        e.preventDefault();
+        el.scrollLeft += e.deltaY;
+      }
+    };
+
+    el.addEventListener("scroll", onScroll, { passive: true });
+    el.addEventListener("wheel", onWheel, { passive: false });
+
+    let observer: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== "undefined") {
+      observer = new ResizeObserver(updateScrollButtons);
+      observer.observe(el);
+    }
+    window.addEventListener("resize", updateScrollButtons);
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      el.removeEventListener("scroll", onScroll);
+      el.removeEventListener("wheel", onWheel);
+      observer?.disconnect();
+      window.removeEventListener("resize", updateScrollButtons);
+    };
+  }, [updateScrollButtons, resetKey]);
+
+  const scrollByDirection = (direction: -1 | 1) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const step = Math.max(160, Math.round(el.clientWidth * 0.6));
+    el.scrollBy({ left: direction * step, behavior: "smooth" });
+  };
+
+  return (
+    <div className="relative flex items-center min-w-0">
+      <div
+        ref={scrollRef}
+        className="flex items-center gap-1.5 w-full min-w-0 overflow-x-auto thin-scrollbar pb-1.5"
+        role="region"
+        aria-label={label}
+      >
+        {children}
+      </div>
+
+      {canScroll.left && (
+        <div className="pointer-events-none absolute inset-y-0 left-0 pb-1.5 flex items-center pr-3 bg-gradient-to-r from-[var(--glass-bg-strong)] to-transparent">
+          <button
+            type="button"
+            onClick={() => scrollByDirection(-1)}
+            className="pointer-events-auto w-7 h-7 rounded-full border border-[var(--glass-border)] bg-[var(--glass-bg-strong)] hover:bg-[var(--surface-muted)] shadow-sm flex items-center justify-center text-[var(--text-primary)] cursor-pointer transition-colors"
+            aria-label={`Scroll ${label} left`}
+          >
+            <ChevronLeft className="w-4 h-4" />
+          </button>
+        </div>
+      )}
+
+      {canScroll.right && (
+        <div className="pointer-events-none absolute inset-y-0 right-0 pb-1.5 flex items-center pl-3 bg-gradient-to-l from-[var(--glass-bg-strong)] to-transparent">
+          <button
+            type="button"
+            onClick={() => scrollByDirection(1)}
+            className="pointer-events-auto w-7 h-7 rounded-full border border-[var(--glass-border)] bg-[var(--glass-bg-strong)] hover:bg-[var(--surface-muted)] shadow-sm flex items-center justify-center text-[var(--text-primary)] cursor-pointer transition-colors"
+            aria-label={`Scroll ${label} right`}
+          >
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 interface StickerBrowserProps {
   open: boolean;
@@ -130,7 +239,7 @@ export function StickerBrowser({
         </div>
 
         {/* Search + Filter Controls */}
-        <div className="px-4 sm:px-6 pt-3 pb-2.5 space-y-2.5 border-b border-[var(--glass-border)] shrink-0">
+        <div className="px-4 sm:px-6 pt-3 pb-2.5 space-y-2 border-b border-[var(--glass-border)] shrink-0 min-w-0">
           {/* Single-line Search Input */}
           <div className="relative">
             <Search className="w-4 h-4 text-[var(--text-secondary)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -160,11 +269,11 @@ export function StickerBrowser({
           </div>
 
           {/* Unit Tabs */}
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <HorizontalScrollRow label="unit filters">
             <button
               type="button"
               onClick={() => handleUnitChange("all")}
-              className={`min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border ${
+              className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border ${
                 unitFilter === "all"
                   ? "border-transparent shadow-xs"
                   : "border-[var(--glass-border)] bg-[var(--surface-muted)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -187,7 +296,7 @@ export function StickerBrowser({
                   key={unit.id}
                   type="button"
                   onClick={() => handleUnitChange(unit.id)}
-                  className={`min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
+                  className={`shrink-0 min-h-[34px] px-3 rounded-full text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
                     active
                       ? "border-transparent shadow-xs"
                       : "border-[var(--glass-border)] bg-[var(--surface-muted)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -209,10 +318,10 @@ export function StickerBrowser({
                 </button>
               );
             })}
-          </div>
+          </HorizontalScrollRow>
 
           {/* Character Chips */}
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <HorizontalScrollRow label="character filters" resetKey={unitFilter}>
             {unitCharacters.map((char) => {
               const active = characterFilter === char.key;
               return (
@@ -222,7 +331,7 @@ export function StickerBrowser({
                   onClick={() =>
                     setCharacterFilter(active ? null : char.key)
                   }
-                  className={`min-h-[32px] px-2.5 rounded-xl text-xs font-medium whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
+                  className={`shrink-0 min-h-[32px] px-2.5 rounded-xl text-xs font-medium whitespace-nowrap transition-colors cursor-pointer border flex items-center gap-1.5 ${
                     active
                       ? "border-transparent"
                       : "border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10"
@@ -246,7 +355,7 @@ export function StickerBrowser({
                 </button>
               );
             })}
-          </div>
+          </HorizontalScrollRow>
         </div>
 
         {/* Sticker Grid */}

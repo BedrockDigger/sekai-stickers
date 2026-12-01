@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { ExternalLink, Github, MessageSquare, Sparkles, X } from "lucide-react";
+import { ExternalLink, Github, MessageSquare, Send, Sparkles, X } from "lucide-react";
 
 interface CreditsModalProps {
   open: boolean;
@@ -85,6 +85,87 @@ export default function CreditsModal({ open, onClose }: CreditsModalProps) {
         </div>
 
         <div className="p-5 overflow-y-auto space-y-5">
+          <section>
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)] mb-2.5">
+              Maintained by
+            </h3>
+            <div
+              className="p-3.5 rounded-2xl border"
+              style={{
+                backgroundColor: "rgba(var(--accent-rgb), 0.1)",
+                borderColor: "rgba(var(--accent-rgb), 0.35)",
+              }}
+            >
+              <div className="flex items-center gap-3">
+                <img
+                  src="https://avatars.githubusercontent.com/BedrockDigger"
+                  alt="BedrockDigger"
+                  className="w-12 h-12 rounded-full object-cover bg-black/20 shrink-0 ring-2"
+                  style={{
+                    // @ts-expect-error Tailwind ring color custom property
+                    "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
+                  }}
+                  loading="lazy"
+                />
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <p className="text-sm sm:text-base font-semibold truncate">
+                      BedrockDigger
+                    </p>
+                    <span
+                      className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold shrink-0"
+                      style={{
+                        backgroundColor: "var(--accent-solid)",
+                        color: "var(--accent-on-solid)",
+                      }}
+                    >
+                      Maintainer
+                    </span>
+                  </div>
+                  <p className="text-xs text-[var(--text-secondary)] mt-0.5">
+                    Modernized UI, expanded stamp library &amp; active maintenance
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-2 mt-3">
+                <a
+                  href="https://github.com/BedrockDigger"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                >
+                  <Github className="w-3.5 h-3.5 shrink-0" />
+                  <span>GitHub: @BedrockDigger</span>
+                </a>
+                <a
+                  href="https://x.com/er1caceae"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="w-3.5 h-3.5 shrink-0 fill-current"
+                    aria-hidden="true"
+                  >
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                  <span>X: @er1caceae</span>
+                </a>
+                <a
+                  href="https://t.me/BedrockDigger"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--glass-border)] bg-[var(--surface-muted)] hover:bg-black/10 dark:hover:bg-white/10 transition-colors"
+                >
+                  <Send className="w-3.5 h-3.5 shrink-0" />
+                  <span>Telegram: @BedrockDigger</span>
+                </a>
+              </div>
+            </div>
+          </section>
+
           <section>
             <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)] mb-2.5">
               Made possible by
