@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { startTransition, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Check, ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 import {
   STICKERS,
@@ -134,17 +134,27 @@ export function StickerBrowser({
   const [search, setSearch] = useState("");
   const [unitFilter, setUnitFilter] = useState<UnitId>("all");
   const [characterFilter, setCharacterFilter] = useState<string | null>(null);
+  const [renderAll, setRenderAll] = useState(false);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      setRenderAll(false);
+      return;
+    }
 
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
-    const timer = window.setTimeout(() => {
-      searchInputRef.current?.focus();
+    const focusTimer = window.setTimeout(() => {
+      if (window.matchMedia("(pointer: fine)").matches) {
+        searchInputRef.current?.focus();
+      }
     }, 50);
+
+    const expandTimer = window.setTimeout(() => {
+      startTransition(() => setRenderAll(true));
+    }, 180);
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
@@ -153,7 +163,8 @@ export function StickerBrowser({
 
     return () => {
       document.body.style.overflow = prevOverflow;
-      window.clearTimeout(timer);
+      window.clearTimeout(focusTimer);
+      window.clearTimeout(expandTimer);
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [open, onClose]);
@@ -188,6 +199,14 @@ export function StickerBrowser({
     );
   }, [search, unitFilter, characterFilter]);
 
+  const hasActiveFilter =
+    search.trim().length > 0 || unitFilter !== "all" || characterFilter !== null;
+
+  const visibleStickers = useMemo(() => {
+    if (renderAll || hasActiveFilter) return filteredStickers;
+    return filteredStickers.slice(0, 36);
+  }, [filteredStickers, renderAll, hasActiveFilter]);
+
   if (!open) return null;
 
   const handleUnitChange = (nextUnit: UnitId) => {
@@ -215,7 +234,7 @@ export function StickerBrowser({
       onClick={onClose}
     >
       <div
-        className="studio-browser-sheet animate-sheet-up sm:animate-modal-pop glass-modal w-full sm:max-w-4xl h-[90dvh] sm:h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden"
+        className="studio-browser-sheet glass-modal w-full sm:max-w-4xl h-[90dvh] sm:h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Mobile bottom-sheet drag indicator */}
@@ -361,7 +380,7 @@ export function StickerBrowser({
             </div>
           ) : (
             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2.5 sm:gap-3">
-              {filteredStickers.map(({ index, sticker }) => {
+              {visibleStickers.map(({ index, sticker }) => {
                 const isSelected = index === selectedIndex;
                 return (
                   <button

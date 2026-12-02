@@ -133,7 +133,7 @@ export function StickerStage({
 
   return (
     <section aria-label="Sticker preview and export">
-      <div className="studio-stage-card glass-panel rounded-3xl p-2.5 sm:p-5 space-y-2.5 sm:space-y-4">
+      <div className="studio-stage-card glass-panel rounded-[22px] sm:rounded-3xl p-2.5 sm:p-5 space-y-2.5 sm:space-y-4">
         {/* Active sticker header bar */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -277,20 +277,20 @@ export function StickerStage({
         <div className="studio-export-bar flex flex-nowrap sm:flex-wrap items-center gap-1.5 sm:gap-2">
           {/* Animated 1x / 2x Resolution Toggle */}
           <div
-            className="relative grid grid-cols-2 rounded-lg sm:rounded-xl p-0.5 sm:p-1 shrink-0 bg-[var(--surface-muted)] border border-[var(--control-border)] shadow-[inset_0_1px_2px_rgba(0,0,0,0.08)]"
+            className="relative grid grid-cols-2 rounded-xl p-0.5 sm:p-1 shrink-0 bg-[var(--surface-muted)] border border-[var(--control-border)] shadow-[inset_0_1px_2px_rgba(0,0,0,0.08)]"
             role="group"
             aria-label="Export resolution"
           >
             <span
               aria-hidden="true"
-              className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] sm:top-1 sm:bottom-1 sm:left-1 sm:w-[calc(50%-4px)] rounded-md sm:rounded-lg bg-[var(--pill-active-bg)] border border-[var(--pill-active-border)] shadow-sm transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] sm:top-1 sm:bottom-1 sm:left-1 sm:w-[calc(50%-4px)] rounded-[10px] sm:rounded-lg bg-[var(--pill-active-bg)] border border-[var(--pill-active-border)] shadow-sm transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                 exportScale === 2 ? "translate-x-full" : "translate-x-0"
               }`}
             />
             <button
               type="button"
               onClick={() => onExportScaleChange(1)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-3 rounded-md sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-3 rounded-[10px] sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer ${
                 exportScale === 1
                   ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -301,7 +301,7 @@ export function StickerStage({
             <button
               type="button"
               onClick={() => onExportScaleChange(2)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-md sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-[10px] sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                 exportScale === 2
                   ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -316,7 +316,7 @@ export function StickerStage({
               type="button"
               onClick={onCopy}
               disabled={!image}
-              className="studio-action-btn glass-control flex-[0.85] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3 rounded-lg sm:rounded-xl flex items-center justify-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-control flex-[0.85] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3 rounded-xl flex items-center justify-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
               <Copy className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               <span>Copy</span>
@@ -326,7 +326,7 @@ export function StickerStage({
               type="button"
               onClick={onDownload}
               disabled={!image}
-              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3.5 rounded-lg sm:rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
               <span>Download</span>
