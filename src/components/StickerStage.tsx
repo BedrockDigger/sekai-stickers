@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import {
   AlertTriangle,
   Copy,
@@ -8,7 +8,7 @@ import {
   RefreshCw,
   Shuffle,
 } from "lucide-react";
-import { formatCharacterName, getUnitForCharacter } from "../data/units";
+import { getUnitForCharacter } from "../data/units";
 import {
   CANVAS_HEIGHT,
   CANVAS_WIDTH,
@@ -129,17 +129,17 @@ export function StickerStage({
   }, [onRandomSticker]);
 
   const unit = getUnitForCharacter(sticker.character);
-  const charDisplayName = formatCharacterName(sticker.character);
+  const unitNameParts = unit.name.split("×");
 
   return (
     <section aria-label="Sticker preview and export">
-      <div className="studio-stage-card glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-5 space-y-2 sm:space-y-4">
+      <div className="studio-stage-card glass-panel rounded-[20px] cozy:rounded-3xl p-2 cozy:p-4 xl:p-5 space-y-2 cozy:space-y-4">
         {/* Active sticker header bar */}
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
+        <div className="flex items-center justify-between gap-1.5 cozy:gap-2">
+          <div className="flex items-center gap-1.5 cozy:gap-2.5 min-w-0">
             <div
               key={sticker.id}
-              className="animate-sticker-pop w-8 h-8 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border transition-colors duration-300"
+              className="animate-sticker-pop w-8 h-8 cozy:w-10 cozy:h-10 rounded-xl overflow-hidden shrink-0 border transition-colors duration-300"
               style={{
                 backgroundColor: "rgba(var(--accent-rgb), 0.16)",
                 borderColor: "rgba(var(--accent-rgb), 0.42)",
@@ -152,16 +152,28 @@ export function StickerStage({
               />
             </div>
             <div className="min-w-0">
-              <p className="text-sm sm:text-base font-semibold leading-tight truncate">
+              <p className="text-sm cozy:text-base font-semibold leading-tight truncate">
                 {sticker.name}
               </p>
-              <p className="text-[11px] sm:text-xs text-[var(--text-secondary)] flex items-center gap-1.5 min-w-0 mt-0.5">
+              <p
+                className="text-[11px] cozy:text-xs text-[var(--text-secondary)] flex items-start gap-1 cozy:gap-1.5 min-w-0 mt-0.5 leading-snug"
+                title={unit.name}
+              >
                 <span
-                  className="w-2 h-2 rounded-full shrink-0"
+                  className="w-1.5 h-1.5 cozy:w-2 cozy:h-2 rounded-full shrink-0 mt-[4px]"
                   style={{ backgroundColor: "var(--accent-solid)" }}
                 />
-                <span className="truncate">
-                  {charDisplayName} · {unit.name}
+                <span className="min-w-0">
+                  {unitNameParts.map((part, idx) => (
+                    <Fragment key={idx}>
+                      {idx > 0 && (
+                        <>
+                          ×<wbr />
+                        </>
+                      )}
+                      {part}
+                    </Fragment>
+                  ))}
                 </span>
               </p>
             </div>
@@ -171,23 +183,23 @@ export function StickerStage({
             <button
               type="button"
               onClick={handleRandomClick}
-              className="studio-action-btn glass-control min-h-[36px] min-w-[36px] sm:min-h-[40px] sm:min-w-[40px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
+              className="studio-action-btn glass-control min-h-[34px] min-w-[34px] cozy:min-h-[40px] cozy:min-w-[40px] cozy:px-3 cozy:lg:px-0 cozy:2xl:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
               title="Random sticker"
               aria-label="Pick a random sticker"
             >
               <Shuffle
                 onAnimationEnd={() => setIsShuffling(false)}
-                className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${isShuffling ? "animate-shuffle-flip" : ""}`}
+                className={`w-3.5 h-3.5 cozy:w-4 cozy:h-4 shrink-0 ${isShuffling ? "animate-shuffle-flip" : ""}`}
               />
-              <span className="hidden sm:inline studio-landscape-hide">Random</span>
+              <span className="hidden cozy:inline cozy:lg:hidden cozy:2xl:inline">Random</span>
             </button>
 
             <button
               type="button"
               onClick={onOpenBrowser}
-              className="studio-action-btn glass-accent-btn min-h-[36px] sm:min-h-[40px] px-2.5 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
+              className="studio-action-btn glass-accent-btn min-h-[34px] cozy:min-h-[40px] px-2 cozy:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
             >
-              <Grid2x2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+              <Grid2x2 className="w-3.5 h-3.5 cozy:w-4 cozy:h-4 shrink-0" />
               <span>Browse</span>
             </button>
           </div>
@@ -196,7 +208,7 @@ export function StickerStage({
         {/* Sticker Canvas Stage */}
         <div className="relative flex justify-center">
           <div
-            className={`studio-canvas-frame relative w-full max-w-[244px] sm:max-w-[296px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-all duration-300 ${
+            className={`studio-canvas-frame relative w-full max-w-[244px] cozy:max-w-[296px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-all duration-300 ${
               isDragging ? "scale-[1.015]" : ""
             }`}
             style={{
@@ -254,10 +266,8 @@ export function StickerStage({
             {!imageError && (
               <div className="pointer-events-none absolute bottom-2 left-2 right-2 flex items-center justify-between text-[10px] font-medium">
                 <span
-                  className={`px-2 py-0.5 rounded-full backdrop-blur-xl border text-white/95 flex items-center gap-1 transition-colors duration-200 ${
-                    isDragging
-                      ? "bg-black/65 border-white/30"
-                      : "bg-black/45 border-white/15"
+                  className={`px-1.5 py-0.5 rounded-md backdrop-blur-md text-white/90 flex items-center gap-1 transition-colors duration-200 select-none ${
+                    isDragging ? "bg-black/60" : "bg-black/40"
                   }`}
                 >
                   <Move className="w-3 h-3" />
@@ -265,7 +275,7 @@ export function StickerStage({
                     ? `X: ${renderOptions.x} · Y: ${renderOptions.y}`
                     : "Drag text"}
                 </span>
-                <span className="px-2 py-0.5 rounded-full bg-black/45 border border-white/15 text-white/90 backdrop-blur-xl tabular-nums">
+                <span className="px-1.5 py-0.5 rounded-md bg-black/40 text-white/85 backdrop-blur-md tabular-nums select-none">
                   {exportScale === 2 ? "592×512" : "296×256"}
                 </span>
               </div>
@@ -274,23 +284,23 @@ export function StickerStage({
         </div>
 
         {/* Export & Actions Bar */}
-        <div className="studio-export-bar flex flex-nowrap sm:flex-wrap items-center gap-1.5 sm:gap-2">
+        <div className="studio-export-bar flex flex-nowrap cozy:flex-wrap items-center gap-1.5 cozy:gap-2">
           {/* Animated 1x / 2x Resolution Toggle */}
           <div
-            className="relative grid grid-cols-2 rounded-xl p-0.5 sm:p-1 shrink-0 bg-[var(--surface-muted)] border border-[var(--control-border)] shadow-[inset_0_1px_2px_rgba(0,0,0,0.08)]"
+            className="relative grid grid-cols-2 rounded-xl p-0.5 cozy:p-1 shrink-0 bg-[var(--surface-muted)] border border-[var(--control-border)] shadow-[inset_0_1px_2px_rgba(0,0,0,0.08)]"
             role="group"
             aria-label="Export resolution"
           >
             <span
               aria-hidden="true"
-              className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] sm:top-1 sm:bottom-1 sm:left-1 sm:w-[calc(50%-4px)] rounded-[10px] sm:rounded-lg bg-[var(--pill-active-bg)] border border-[var(--pill-active-border)] shadow-sm transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] cozy:top-1 cozy:bottom-1 cozy:left-1 cozy:w-[calc(50%-4px)] rounded-[10px] cozy:rounded-lg bg-[var(--pill-active-bg)] border border-[var(--pill-active-border)] shadow-sm transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                 exportScale === 2 ? "translate-x-full" : "translate-x-0"
               }`}
             />
             <button
               type="button"
               onClick={() => onExportScaleChange(1)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-3 rounded-[10px] sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] cozy:min-h-[36px] px-2 cozy:px-3 rounded-[10px] cozy:rounded-lg text-[11px] cozy:text-xs font-semibold transition-colors cursor-pointer ${
                 exportScale === 1
                   ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -301,7 +311,7 @@ export function StickerStage({
             <button
               type="button"
               onClick={() => onExportScaleChange(2)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-[10px] sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] cozy:min-h-[36px] px-2 cozy:px-2.5 rounded-[10px] cozy:rounded-lg text-[11px] cozy:text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                 exportScale === 2
                   ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
@@ -311,14 +321,14 @@ export function StickerStage({
             </button>
           </div>
 
-          <div className="studio-export-actions flex-1 flex items-center gap-1.5 sm:gap-2 min-w-0 sm:min-w-[216px]">
+          <div className="studio-export-actions flex-1 flex items-center gap-1.5 cozy:gap-2 min-w-0 cozy:min-w-[216px]">
             <button
               type="button"
               onClick={onCopy}
               disabled={!image}
-              className="studio-action-btn glass-control flex-[0.85] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3 rounded-xl flex items-center justify-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-control flex-[0.85] min-h-[36px] cozy:min-h-[44px] px-2.5 cozy:px-3 rounded-xl flex items-center justify-center gap-1 cozy:gap-1.5 text-xs cozy:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
-              <Copy className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+              <Copy className="w-3.5 h-3.5 cozy:w-4 cozy:h-4 shrink-0" />
               <span>Copy</span>
             </button>
 
@@ -326,9 +336,9 @@ export function StickerStage({
               type="button"
               onClick={onDownload}
               disabled={!image}
-              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[36px] cozy:min-h-[44px] px-2.5 cozy:px-3.5 rounded-xl flex items-center justify-center gap-1.5 cozy:gap-2 text-xs cozy:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
-              <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
+              <Download className="w-3.5 h-3.5 cozy:w-4 cozy:h-4 shrink-0" aria-hidden="true" />
               <span>Download</span>
             </button>
           </div>
