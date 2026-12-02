@@ -50,10 +50,8 @@ export default function App() {
 
   const [browserOpen, setBrowserOpen] = useState<boolean>(false);
   const [creditsOpen, setCreditsOpen] = useState<boolean>(false);
-  const [copiedRecently, setCopiedRecently] = useState<boolean>(false);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
   const toastIdRef = useRef<number>(1);
-  const copyTimerRef = useRef<number | null>(null);
 
   const activeSticker = STICKERS[characterIndex] ?? STICKERS[0];
 
@@ -90,12 +88,6 @@ export default function App() {
       active = false;
     };
   }, [activeSticker.img, retryCount]);
-
-  useEffect(() => {
-    return () => {
-      if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
-    };
-  }, []);
 
   const applyStickerDefaults = useCallback(
     (index: number, preserveText: boolean) => {
@@ -228,9 +220,6 @@ export default function App() {
           "image/png": blobPromise,
         }),
       ]);
-      setCopiedRecently(true);
-      if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current);
-      copyTimerRef.current = window.setTimeout(() => setCopiedRecently(false), 1800);
       pushToast("success", "Copied sticker PNG to clipboard");
     } catch {
       pushToast("error", "Could not copy to clipboard — try Download instead");
@@ -294,7 +283,6 @@ export default function App() {
               onRandomSticker={handleRandomSticker}
               onCopy={handleCopy}
               onDownload={handleDownload}
-              copiedRecently={copiedRecently}
             />
           </div>
 

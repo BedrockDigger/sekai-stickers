@@ -247,7 +247,7 @@ export function StickerBrowser({
         <div className="px-4 sm:px-6 pt-3 pb-2.5 space-y-2 border-b border-[var(--glass-border-subtle)] shrink-0 min-w-0">
           {/* Single-line Search Input */}
           <div className="relative">
-            <Search className="w-4 h-4 text-[var(--text-secondary)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="z-10 w-4 h-4 text-[var(--text-secondary)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               ref={searchInputRef}
               id="picker-search-input"
@@ -255,7 +255,7 @@ export function StickerBrowser({
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by character, sticker name, caption, or ID..."
-              className="w-full min-h-[42px] pl-10 pr-10 rounded-xl bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] text-sm focus:outline-none focus:ring-2 transition-shadow"
+              className="w-full min-h-[42px] pl-10 pr-10 rounded-xl bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] text-sm focus:outline-none focus:ring-2 transition-shadow"
               style={{
                 // @ts-expect-error Tailwind focus ring custom property
                 "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
@@ -265,7 +265,7 @@ export function StickerBrowser({
               <button
                 type="button"
                 onClick={() => setSearch("")}
-                className="absolute right-2 top-1/2 -translate-y-1/2 min-h-[32px] min-w-[32px] rounded-lg flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+                className="z-10 absolute right-2 top-1/2 -translate-y-1/2 min-h-[32px] min-w-[32px] rounded-lg flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
                 aria-label="Clear search"
               >
                 <X className="w-4 h-4" />

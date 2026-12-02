@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   AlertTriangle,
-  Check,
   Copy,
   Download,
   Grid2x2,
@@ -32,7 +31,6 @@ interface StickerStageProps {
   onRandomSticker: () => void;
   onCopy: () => Promise<void>;
   onDownload: () => Promise<void>;
-  copiedRecently: boolean;
 }
 
 export function StickerStage({
@@ -49,7 +47,6 @@ export function StickerStage({
   onRandomSticker,
   onCopy,
   onDownload,
-  copiedRecently,
 }: StickerStageProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const draggingRef = useRef<{
@@ -60,7 +57,7 @@ export function StickerStage({
     startY: number;
   } | null>(null);
   const [isDragging, setIsDragging] = useState(false);
-  const [shuffleTick, setShuffleTick] = useState(0);
+  const [isShuffling, setIsShuffling] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -126,7 +123,8 @@ export function StickerStage({
   );
 
   const handleRandomClick = useCallback(() => {
-    setShuffleTick((t) => t + 1);
+    setIsShuffling(false);
+    window.requestAnimationFrame(() => setIsShuffling(true));
     onRandomSticker();
   }, [onRandomSticker]);
 
@@ -178,8 +176,8 @@ export function StickerStage({
               aria-label="Pick a random sticker"
             >
               <Shuffle
-                key={shuffleTick}
-                className={`w-4 h-4 shrink-0 ${shuffleTick > 0 ? "animate-spin-once" : ""}`}
+                onAnimationEnd={() => setIsShuffling(false)}
+                className={`w-4 h-4 shrink-0 ${isShuffling ? "animate-shuffle-flip" : ""}`}
               />
               <span className="hidden sm:inline studio-landscape-hide">Random</span>
             </button>
@@ -198,7 +196,7 @@ export function StickerStage({
         {/* Sticker Canvas Stage */}
         <div className="relative flex justify-center">
           <div
-            className={`studio-canvas-frame relative w-full max-w-[196px] sm:max-w-[290px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-all duration-300 ${
+            className={`studio-canvas-frame relative w-full max-w-[244px] sm:max-w-[296px] lg:max-w-[390px] aspect-[296/256] rounded-2xl overflow-hidden sticker-checkerboard border transition-all duration-300 ${
               isDragging ? "scale-[1.015]" : ""
             }`}
             style={{
@@ -276,25 +274,25 @@ export function StickerStage({
         </div>
 
         {/* Export & Actions Bar */}
-        <div className="studio-export-bar flex flex-wrap items-center gap-2">
+        <div className="studio-export-bar flex flex-nowrap sm:flex-wrap items-center gap-1.5 sm:gap-2">
           {/* Animated 1x / 2x Resolution Toggle */}
           <div
-            className="glass-control relative grid grid-cols-2 rounded-xl p-1 shrink-0"
+            className="relative grid grid-cols-2 rounded-lg sm:rounded-xl p-0.5 sm:p-1 shrink-0 bg-[var(--surface-muted)] border border-[var(--control-border)] shadow-[inset_0_1px_2px_rgba(0,0,0,0.08)]"
             role="group"
             aria-label="Export resolution"
           >
             <span
               aria-hidden="true"
-              className={`absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-lg bg-white/85 dark:bg-white/18 border border-white/40 dark:border-white/15 shadow-xs transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] sm:top-1 sm:bottom-1 sm:left-1 sm:w-[calc(50%-4px)] rounded-md sm:rounded-lg bg-[var(--pill-active-bg)] border border-[var(--pill-active-border)] shadow-sm transition-transform duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                 exportScale === 2 ? "translate-x-full" : "translate-x-0"
               }`}
             />
             <button
               type="button"
               onClick={() => onExportScaleChange(1)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[36px] px-3 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-3 rounded-md sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer ${
                 exportScale === 1
-                  ? "text-slate-900 dark:text-white"
+                  ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -303,9 +301,9 @@ export function StickerStage({
             <button
               type="button"
               onClick={() => onExportScaleChange(2)}
-              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[36px] px-2.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              className={`studio-action-btn studio-scale-btn relative z-10 min-h-[30px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-md sm:rounded-lg text-[11px] sm:text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap ${
                 exportScale === 2
-                  ? "text-slate-900 dark:text-white"
+                  ? "text-[var(--text-primary)]"
                   : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -313,33 +311,24 @@ export function StickerStage({
             </button>
           </div>
 
-          <div className="studio-export-actions flex-1 flex items-center gap-2 min-w-[216px]">
+          <div className="studio-export-actions flex-1 flex items-center gap-1.5 sm:gap-2 min-w-0 sm:min-w-[216px]">
             <button
               type="button"
               onClick={onCopy}
               disabled={!image}
-              className="studio-action-btn glass-control flex-[0.85] min-h-[44px] px-3 rounded-xl flex items-center justify-center gap-1.5 text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-control flex-[0.85] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3 rounded-lg sm:rounded-xl flex items-center justify-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
-              {copiedRecently ? (
-                <>
-                  <Check className="w-4 h-4 shrink-0 text-emerald-400 animate-sticker-pop" />
-                  <span>Copied!</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-4 h-4 shrink-0" />
-                  <span>Copy</span>
-                </>
-              )}
+              <Copy className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+              <span>Copy</span>
             </button>
 
             <button
               type="button"
               onClick={onDownload}
               disabled={!image}
-              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[44px] px-3.5 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
+              className="studio-action-btn glass-accent-btn flex-[1.25] min-h-[36px] sm:min-h-[44px] px-2.5 sm:px-3.5 rounded-lg sm:rounded-xl flex items-center justify-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold whitespace-nowrap disabled:opacity-45 cursor-pointer"
             >
-              <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
               <span>Download</span>
             </button>
           </div>

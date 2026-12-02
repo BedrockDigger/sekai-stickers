@@ -111,12 +111,13 @@ function ToggleSwitch({ id, checked, onChange, label, description }: ToggleSwitc
         role="switch"
         aria-checked={checked}
         onClick={() => onChange(!checked)}
-        className="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border border-[var(--glass-border)] transition-all duration-200 cursor-pointer"
+        className="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-all duration-200 cursor-pointer"
         style={{
-          backgroundColor: checked ? "var(--accent-solid)" : "var(--surface-muted)",
+          backgroundColor: checked ? "var(--accent-solid)" : "var(--track-bg)",
+          borderColor: checked ? "rgba(255, 255, 255, 0.28)" : "var(--track-border)",
           boxShadow: checked
             ? "0 4px 14px -2px rgba(var(--accent-rgb), 0.55), inset 0 1px 0 rgba(255,255,255,0.3)"
-            : "inset 0 1px 2px rgba(0,0,0,0.18)",
+            : "inset 0 1px 2px rgba(0,0,0,0.16)",
         }}
       >
         <span
@@ -237,7 +238,7 @@ export function EditorControls({
             value={text}
             onChange={(e) => onTextChange(e.target.value)}
             placeholder="Type your sticker caption (press Enter for a new line)..."
-            className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] focus:outline-none focus:ring-2 transition-all resize-y min-h-[68px]"
+            className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] focus:outline-none focus:ring-2 transition-all resize-y min-h-[68px]"
             style={{
               // @ts-expect-error CSS custom property for Tailwind ring color
               "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
@@ -394,7 +395,7 @@ export function EditorControls({
               aria-hidden={!curved}
             >
               <div className="overflow-hidden">
-                <div className="p-3 rounded-2xl bg-[var(--surface-muted)] backdrop-blur-md border border-[var(--glass-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)]">
+                <div className="p-3 rounded-2xl bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)]">
                   <SliderRow
                     id="curve-strength-slider"
                     label="Curve strength"
