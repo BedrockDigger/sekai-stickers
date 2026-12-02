@@ -263,10 +263,10 @@ export default function App() {
         onOpenCredits={() => setCreditsOpen(true)}
       />
 
-      <main className="studio-main flex-1 w-full max-w-6xl mx-auto studio-safe-x py-4 sm:py-6">
-        <div className="studio-grid flex flex-col lg:grid lg:grid-cols-12 gap-4 sm:gap-6 lg:items-start">
+      <main className="studio-main flex-1 w-full max-w-6xl mx-auto studio-safe-x py-2 sm:py-6">
+        <div className="studio-grid flex flex-col lg:grid lg:grid-cols-12 gap-2.5 sm:gap-6 lg:items-start">
           <div
-            className="studio-stage-col animate-glass-enter sticky top-0 z-20 -mx-3 px-3 sm:-mx-6 sm:px-6 pt-2 pb-1 bg-[var(--bg-base)] lg:bg-transparent lg:mx-0 lg:px-0 lg:pt-0 lg:pb-0 lg:top-6 lg:col-span-5"
+            className="studio-stage-col animate-glass-enter sticky top-0 z-20 -mx-3 px-3 sm:-mx-6 sm:px-6 pt-1.5 pb-1 sm:pt-2 bg-[var(--bg-base)] lg:bg-transparent lg:mx-0 lg:px-0 lg:pt-0 lg:pb-0 lg:top-6 lg:col-span-5"
             style={{ animationDelay: "60ms" }}
           >
             <StickerStage
@@ -319,7 +319,7 @@ export default function App() {
         </div>
       </main>
 
-      <footer className="w-full max-w-6xl mx-auto px-4 sm:px-6 pb-5 pt-2 text-center text-xs text-[var(--text-secondary)]">
+      <footer className="w-full max-w-6xl mx-auto px-4 sm:px-6 pb-3 pt-1 sm:pb-5 sm:pt-2 text-center text-[11px] sm:text-xs text-[var(--text-secondary)]">
         <p className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1">
           <span>Created by</span>
           <button

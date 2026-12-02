@@ -133,13 +133,13 @@ export function StickerStage({
 
   return (
     <section aria-label="Sticker preview and export">
-      <div className="studio-stage-card glass-panel rounded-[22px] sm:rounded-3xl p-2.5 sm:p-5 space-y-2.5 sm:space-y-4">
+      <div className="studio-stage-card glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-5 space-y-2 sm:space-y-4">
         {/* Active sticker header bar */}
         <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5 min-w-0">
+          <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
             <div
               key={sticker.id}
-              className="animate-sticker-pop w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border transition-colors duration-300"
+              className="animate-sticker-pop w-8 h-8 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border transition-colors duration-300"
               style={{
                 backgroundColor: "rgba(var(--accent-rgb), 0.16)",
                 borderColor: "rgba(var(--accent-rgb), 0.42)",
@@ -171,13 +171,13 @@ export function StickerStage({
             <button
               type="button"
               onClick={handleRandomClick}
-              className="studio-action-btn glass-control min-h-[40px] min-w-[40px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
+              className="studio-action-btn glass-control min-h-[36px] min-w-[36px] sm:min-h-[40px] sm:min-w-[40px] sm:px-3 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
               title="Random sticker"
               aria-label="Pick a random sticker"
             >
               <Shuffle
                 onAnimationEnd={() => setIsShuffling(false)}
-                className={`w-4 h-4 shrink-0 ${isShuffling ? "animate-shuffle-flip" : ""}`}
+                className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 ${isShuffling ? "animate-shuffle-flip" : ""}`}
               />
               <span className="hidden sm:inline studio-landscape-hide">Random</span>
             </button>
@@ -185,9 +185,9 @@ export function StickerStage({
             <button
               type="button"
               onClick={onOpenBrowser}
-              className="studio-action-btn glass-accent-btn min-h-[40px] px-3 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
+              className="studio-action-btn glass-accent-btn min-h-[36px] sm:min-h-[40px] px-2.5 sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-semibold cursor-pointer"
             >
-              <Grid2x2 className="w-4 h-4 shrink-0" />
+              <Grid2x2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
               <span>Browse</span>
             </button>
           </div>

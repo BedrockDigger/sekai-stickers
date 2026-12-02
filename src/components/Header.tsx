@@ -32,12 +32,12 @@ export function Header({
         : "Theme: Dark — switch to Auto";
 
   return (
-    <header className="studio-header animate-glass-enter w-full max-w-6xl mx-auto studio-safe-x pt-3 sm:pt-5">
-      <div className="studio-header-bar glass-panel rounded-[20px] sm:rounded-3xl p-2 sm:p-3 flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+    <header className="studio-header animate-glass-enter w-full max-w-6xl mx-auto studio-safe-x pt-2 sm:pt-5">
+      <div className="studio-header-bar glass-panel rounded-[18px] sm:rounded-3xl p-1.5 sm:p-3 flex items-center justify-between gap-2.5 sm:gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 min-w-0">
           <div
             key={sticker.id}
-            className="animate-sticker-pop w-10 h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
+            className="animate-sticker-pop w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shrink-0 border flex items-center justify-center transition-colors duration-300"
             style={{
               backgroundColor: "rgba(var(--accent-rgb), 0.18)",
               borderColor: "rgba(var(--accent-rgb), 0.45)",
@@ -71,7 +71,7 @@ export function Header({
           <button
             type="button"
             onClick={onToggleTheme}
-            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
+            className="studio-header-btn group glass-control h-9 min-w-[36px] sm:h-10 sm:min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
             aria-label={themeTitle}
             title={themeTitle}
           >
@@ -91,7 +91,7 @@ export function Header({
           <button
             type="button"
             onClick={onOpenCredits}
-            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
+            className="studio-header-btn group glass-control h-9 min-w-[36px] sm:h-10 sm:min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium cursor-pointer"
             aria-label="Credits and info"
             title="Credits & Info"
           >
@@ -103,7 +103,7 @@ export function Header({
             href="https://github.com/BedrockDigger/sekai-stickers"
             target="_blank"
             rel="noopener noreferrer"
-            className="studio-header-btn group glass-control h-10 min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium"
+            className="studio-header-btn group glass-control h-9 min-w-[36px] sm:h-10 sm:min-w-[40px] sm:px-3.5 rounded-xl flex items-center justify-center gap-1.5 text-xs font-medium"
             aria-label="View source on GitHub"
             title="Star on GitHub"
           >

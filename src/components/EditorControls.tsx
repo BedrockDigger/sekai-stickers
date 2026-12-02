@@ -31,6 +31,7 @@ interface EditorControlsProps {
 interface SliderRowProps {
   id: string;
   label: string;
+  mobileLabel?: string;
   value: number;
   min: number;
   max: number;
@@ -43,6 +44,7 @@ interface SliderRowProps {
 function SliderRow({
   id,
   label,
+  mobileLabel,
   value,
   min,
   max,
@@ -52,22 +54,29 @@ function SliderRow({
   quickAction,
 }: SliderRowProps) {
   return (
-    <div className="space-y-1">
-      <div className="flex items-center justify-between gap-2">
-        <label htmlFor={id} className="text-xs sm:text-sm font-medium">
-          {label}
+    <div className="space-y-0.5 sm:space-y-1 min-w-0">
+      <div className="flex items-center justify-between gap-1.5 sm:gap-2">
+        <label htmlFor={id} className="text-xs sm:text-sm font-medium truncate">
+          {mobileLabel ? (
+            <>
+              <span className="sm:hidden">{mobileLabel}</span>
+              <span className="hidden sm:inline">{label}</span>
+            </>
+          ) : (
+            label
+          )}
         </label>
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
           {quickAction && (
             <button
               type="button"
               onClick={quickAction.onClick}
-              className="glass-control text-[11px] font-medium px-2 py-0.5 rounded-md text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
+              className="glass-control text-[11px] font-medium px-1.5 sm:px-2 py-0.5 rounded-md text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer"
             >
               {quickAction.label}
             </button>
           )}
-          <span className="glass-control text-xs font-semibold tabular-nums px-2 py-0.5 rounded-md min-w-[3.25rem] text-center">
+          <span className="glass-control text-[11px] sm:text-xs font-semibold tabular-nums px-1.5 sm:px-2 py-0.5 rounded-md min-w-[2.65rem] sm:min-w-[3.25rem] text-center">
             {displayValue}
           </span>
         </div>
@@ -96,11 +105,11 @@ interface ToggleSwitchProps {
 
 function ToggleSwitch({ id, checked, onChange, label, description }: ToggleSwitchProps) {
   return (
-    <div className="flex items-center justify-between gap-3 py-1">
-      <label htmlFor={id} className="cursor-pointer select-none">
+    <div className="flex items-center justify-between gap-3 py-0.5 sm:py-1">
+      <label htmlFor={id} className="cursor-pointer select-none min-w-0">
         <span className="block text-xs sm:text-sm font-medium">{label}</span>
         {description && (
-          <span className="block text-[11px] text-[var(--text-secondary)]">
+          <span className="hidden sm:block text-[11px] text-[var(--text-secondary)]">
             {description}
           </span>
         )}
@@ -111,7 +120,7 @@ function ToggleSwitch({ id, checked, onChange, label, description }: ToggleSwitc
         role="switch"
         aria-checked={checked}
         onClick={() => onChange(!checked)}
-        className="relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-all duration-200 cursor-pointer"
+        className="relative inline-flex h-6 w-11 sm:h-7 sm:w-12 shrink-0 items-center rounded-full border transition-all duration-200 cursor-pointer"
         style={{
           backgroundColor: checked ? "var(--accent-solid)" : "var(--track-bg)",
           borderColor: checked ? "rgba(255, 255, 255, 0.28)" : "var(--track-border)",
@@ -121,8 +130,8 @@ function ToggleSwitch({ id, checked, onChange, label, description }: ToggleSwitc
         }}
       >
         <span
-          className={`inline-block h-5 w-5 rounded-full bg-white shadow-sm transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
-            checked ? "translate-x-6" : "translate-x-1"
+          className={`inline-block h-4 w-4 sm:h-5 sm:w-5 rounded-full bg-white shadow-sm transition-transform duration-200 ease-[cubic-bezier(0.34,1.56,0.64,1)] ${
+            checked ? "translate-x-5 sm:translate-x-6" : "translate-x-1"
           }`}
         />
       </button>
@@ -184,13 +193,13 @@ export function EditorControls({
 
   return (
     <section aria-label="Sticker customization controls">
-      <div className="glass-panel rounded-3xl p-4 sm:p-6 space-y-5">
+      <div className="glass-panel rounded-[20px] sm:rounded-3xl p-2.5 sm:p-6 space-y-3 sm:space-y-5">
         {/* Caption Input Section */}
-        <div className="space-y-2.5">
+        <div className="space-y-2 sm:space-y-2.5">
           <div className="flex items-center justify-between gap-2">
             <label
               htmlFor="main-text-input"
-              className="flex items-center gap-2 text-sm font-semibold"
+              className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold"
             >
               <Type className="w-4 h-4" style={{ color: "var(--accent-text)" }} />
               <span>Sticker Text</span>
@@ -211,7 +220,7 @@ export function EditorControls({
               <button
                 type="button"
                 onClick={handleInsertNewLine}
-                className="glass-control text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2.5 py-1 rounded-lg cursor-pointer whitespace-nowrap"
+                className="glass-control text-[11px] sm:text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg cursor-pointer whitespace-nowrap"
                 title="Insert a new line"
               >
                 <CornerDownLeft className="w-3.5 h-3.5 shrink-0" />
@@ -221,7 +230,7 @@ export function EditorControls({
                 <button
                   type="button"
                   onClick={() => onTextChange("")}
-                  className="glass-control text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2.5 py-1 rounded-lg cursor-pointer whitespace-nowrap"
+                  className="glass-control text-[11px] sm:text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg cursor-pointer whitespace-nowrap"
                 >
                   <Eraser className="w-3.5 h-3.5 shrink-0" />
                   <span>Clear</span>
@@ -238,7 +247,7 @@ export function EditorControls({
             value={text}
             onChange={(e) => onTextChange(e.target.value)}
             placeholder="Type your sticker caption (press Enter for a new line)..."
-            className="w-full rounded-2xl px-3.5 py-2.5 text-sm sm:text-base bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] focus:outline-none focus:ring-2 transition-all resize-y min-h-[68px]"
+            className="w-full rounded-xl sm:rounded-2xl px-3 py-2 sm:px-3.5 sm:py-2.5 text-sm sm:text-base bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)] focus:outline-none focus:ring-2 transition-all resize-y min-h-[52px] sm:min-h-[68px]"
             style={{
               // @ts-expect-error CSS custom property for Tailwind ring color
               "--tw-ring-color": "rgba(var(--accent-rgb), 0.55)",
@@ -257,39 +266,42 @@ export function EditorControls({
         <hr className="border-[var(--glass-border-subtle)]" />
 
         {/* Typography & Color */}
-        <div className="space-y-3">
-          <h2 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+        <div className="space-y-2 sm:space-y-3">
+          <h2 className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
             Typography &amp; Color
           </h2>
 
-          <SliderRow
-            id="font-size-slider"
-            label="Font size"
-            value={fontSize}
-            min={10}
-            max={100}
-            displayValue={`${fontSize}px`}
-            onChange={onFontSizeChange}
-          />
-
-          <div className={isMultiline ? "transition-opacity duration-200" : "opacity-75 transition-opacity duration-200"}>
+          <div className="grid grid-cols-2 sm:grid-cols-1 gap-x-3 gap-y-2 sm:gap-y-3">
             <SliderRow
-              id="line-spacing-slider"
-              label={isMultiline ? "Line spacing" : "Line spacing (multiline)"}
-              value={lineSpacing}
-              min={18}
-              max={140}
-              displayValue={`${lineSpacing}px`}
-              onChange={onLineSpacingChange}
-              quickAction={
-                !autoLineSpacing
-                  ? { label: "Auto", onClick: onResetLineSpacingAuto }
-                  : undefined
-              }
+              id="font-size-slider"
+              label="Font size"
+              value={fontSize}
+              min={10}
+              max={100}
+              displayValue={`${fontSize}px`}
+              onChange={onFontSizeChange}
             />
+
+            <div className={isMultiline ? "transition-opacity duration-200 min-w-0" : "opacity-75 transition-opacity duration-200 min-w-0"}>
+              <SliderRow
+                id="line-spacing-slider"
+                label={isMultiline ? "Line spacing" : "Line spacing (multiline)"}
+                mobileLabel="Spacing"
+                value={lineSpacing}
+                min={18}
+                max={140}
+                displayValue={`${lineSpacing}px`}
+                onChange={onLineSpacingChange}
+                quickAction={
+                  !autoLineSpacing
+                    ? { label: "Auto", onClick: onResetLineSpacingAuto }
+                    : undefined
+                }
+              />
+            </div>
           </div>
 
-          <div className="flex items-center justify-between gap-3 pt-1">
+          <div className="flex items-center justify-between gap-3 pt-0 sm:pt-1">
             <label
               htmlFor="text-color-picker"
               className="flex items-center gap-2 text-xs sm:text-sm font-medium"
@@ -302,7 +314,7 @@ export function EditorControls({
                 <button
                   type="button"
                   onClick={() => onTextColorChange(officialColor)}
-                  className="glass-control min-h-[34px] px-2.5 rounded-lg text-xs font-medium flex items-center gap-1.5 cursor-pointer"
+                  className="glass-control min-h-[32px] sm:min-h-[34px] px-2 sm:px-2.5 rounded-lg text-xs font-medium flex items-center gap-1.5 cursor-pointer"
                   title="Restore character's official color"
                 >
                   <span
@@ -314,16 +326,16 @@ export function EditorControls({
               )}
               <label
                 htmlFor="text-color-picker"
-                className="glass-control min-h-[36px] px-2.5 rounded-xl flex items-center gap-2 cursor-pointer"
+                className="glass-control min-h-[32px] sm:min-h-[36px] px-2 sm:px-2.5 rounded-xl flex items-center gap-2 cursor-pointer"
               >
                 <input
                   id="text-color-picker"
                   type="color"
                   value={textColor}
                   onChange={(e) => onTextColorChange(e.target.value)}
-                  className="w-5 h-5 rounded-md border-0 bg-transparent p-0 cursor-pointer"
+                  className="w-4 h-4 sm:w-5 sm:h-5 rounded-md border-0 bg-transparent p-0 cursor-pointer"
                 />
-                <span className="text-xs font-mono uppercase">{textColor}</span>
+                <span className="text-[11px] sm:text-xs font-mono uppercase">{textColor}</span>
               </label>
             </div>
           </div>
@@ -332,12 +344,12 @@ export function EditorControls({
         <hr className="border-[var(--glass-border-subtle)]" />
 
         {/* Position & Transform */}
-        <div className="space-y-3">
+        <div className="space-y-2 sm:space-y-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+            <h2 className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
               Position &amp; Transform
             </h2>
-            <span className="text-[11px] text-[var(--text-secondary)]">
+            <span className="hidden sm:inline text-[11px] text-[var(--text-secondary)]">
               Tip: drag directly on sticker
             </span>
           </div>
@@ -357,10 +369,11 @@ export function EditorControls({
             }
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+          <div className="grid grid-cols-2 gap-x-3 sm:gap-x-4 gap-y-1.5 sm:gap-y-2">
             <SliderRow
               id="pos-x-slider"
               label="Horizontal (X)"
+              mobileLabel="Pos X"
               value={x}
               min={0}
               max={CANVAS_WIDTH}
@@ -370,6 +383,7 @@ export function EditorControls({
             <SliderRow
               id="pos-y-slider"
               label="Vertical (Y)"
+              mobileLabel="Pos Y"
               value={y}
               min={0}
               max={CANVAS_HEIGHT}
@@ -378,7 +392,7 @@ export function EditorControls({
             />
           </div>
 
-          <div className="pt-1 space-y-2">
+          <div className="space-y-1.5 sm:space-y-2">
             <ToggleSwitch
               id="curved-text-switch"
               checked={curved}
@@ -395,7 +409,7 @@ export function EditorControls({
               aria-hidden={!curved}
             >
               <div className="overflow-hidden">
-                <div className="p-3 rounded-2xl bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)]">
+                <div className="p-2.5 sm:p-3 rounded-xl sm:rounded-2xl bg-[var(--control-bg)] backdrop-blur-md border border-[var(--control-border)] shadow-[inset_0_1px_0_0_var(--glass-highlight)]">
                   <SliderRow
                     id="curve-strength-slider"
                     label="Curve strength"
@@ -423,7 +437,7 @@ export function EditorControls({
         </div>
 
         {/* Footer Reset Action */}
-        <div className="pt-1 flex items-center justify-between gap-3">
+        <div className="pt-0.5 sm:pt-1 flex items-center justify-between gap-3">
           <div className="hidden sm:flex items-center gap-1.5 text-xs text-[var(--text-secondary)]">
             <Sparkles className="w-3.5 h-3.5" style={{ color: "var(--accent-text)" }} />
             <span>Theme adapts to character color</span>
@@ -431,7 +445,7 @@ export function EditorControls({
           <button
             type="button"
             onClick={onResetDefaults}
-            className="group glass-control w-full sm:w-auto min-h-[42px] px-4 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
+            className="group glass-control w-full sm:w-auto min-h-[38px] sm:min-h-[42px] px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
           >
             <RotateCcw className="w-4 h-4 transition-transform duration-300 group-hover:-rotate-90" />
             <span>Reset to sticker defaults</span>
